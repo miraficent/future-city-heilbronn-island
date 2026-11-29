@@ -1,47 +1,5 @@
 [
  {
-  "id": "hdf:261H304002",
-  "quelle": "hdf",
-  "titel": "Programmieren Lernen - Scratch",
-  "teaser": "Für Kinder von 8 bis 12 Jahren ohne Begleitperson In diesem Workshop erlernen die Kinder die visuelle Programmiersprache Scratch, speziell für Kinder konzipiert. Ganz ohne Vorkenntnisse können die Kinder durch das Zusammenfügen von Code-Blöcken eigene Programme erstellen. In Zweiergruppen…",
-  "url": "https://hdf-hn.de/kurs/programmieren-lernen-scratch-261H304002/",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder",
-   "teens",
-   "familien"
-  ],
-  "alterMin": 8,
-  "alterMax": 12,
-  "termine": [
-   {
-    "start": "2026-11-28T12:30:00+01:00",
-    "ende": "2026-11-28T15:30:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Heilbronn",
-   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 4",
-   "online": false,
-   "lat": 49.1453958,
-   "lon": 9.2089472
-  },
-  "kosten": {
-   "euro": 30,
-   "text": "30 €"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Scratch"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "ipai:ki-salon-workshop-erstelle-dein-board-of-excellence",
   "quelle": "ipai",
   "titel": "KI SALON WORKSHOP: Erstelle dein Board of Excellence",
