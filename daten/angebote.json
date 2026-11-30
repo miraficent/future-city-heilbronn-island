@@ -322,44 +322,6 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
-  "id": "aim:262410DKI",
-  "quelle": "aim",
-  "titel": "Deepfakes & soziale Medien: Wie KI den Alltag von Kindern und Jugendlichen prägt",
-  "teaser": "Wie können Deepfakes und KI-generierte Inhalte eingeordnet und Schüler/-innen für einen reflektierten Umgang sensibilisiert werden? In diesem Kurs stehen grundlegende Entwicklungen rund um Künstliche Intelligenz und deren Bedeutung für die Lebenswelt von Kindern und Jugendlichen im Mittelpunkt…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Deepfakes-soziale-Medien-Wie-KI-den-Alltag-von-Kindern-und-Jugendlichen-praegt/262410DKI",
-  "themen": [
-   "ki"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "fachkraefte"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-02T16:30:00+01:00",
-    "ende": "2026-12-02T19:45:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "frei",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "KI",
-   "künstliche Intelligenz"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "aim:262420PY",
   "quelle": "aim",
   "titel": "Programmieren lernen mit Python (12–16 Jahre)",
