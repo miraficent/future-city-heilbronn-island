@@ -1,147 +1,5 @@
 [
  {
-  "id": "ipai:ki-salon-workshop-erstelle-dein-board-of-excellence",
-  "quelle": "ipai",
-  "titel": "KI SALON WORKSHOP: Erstelle dein Board of Excellence",
-  "teaser": "In diesem Workshop zeigt Rafaela Fleischer, wie ihr euch euer eigenes „Board of Excellence“ aufbaut – ein persönliches Experten-Team in ChatGPT oder Claude, ganz ohne Programmieren oder technisches Setup. Ihr lernt, wie ihr KI gezielt als Denk- und Sparringspartner nutzt, um blinde Flecken…",
-  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-erstelle-dein-board-of-excellence/",
-  "themen": [
-   "ki"
-  ],
-  "art": "workshop",
-  "zielgruppen": [
-   "erwachsene"
-  ],
-  "termine": [
-   {
-    "start": "2026-11-30T12:30:00+01:00",
-    "ende": "2026-11-30T14:30:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "IPAI",
-   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1558958,
-   "lon": 9.207604
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "KI",
-   "AI",
-   "ChatGPT",
-   "Prompt"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "aim:262420SC",
-  "quelle": "aim",
-  "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
-  "teaser": "Starte deine eigene Weltraummission und lerne, wie Programmieren geht! In unserem Kurs „Visuelle Programmierung mit Scratch – Reise zum Planeten Mars“ lernen Kinder von 8 bis 11 Jahren die Grundlagen des Programmierens. Mit Scratch, einer einfachen und intuitiven Programmiersprache, gestalten sie…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scratch-Reise-zum-Planeten-Mars-811-Jahre/262420SC",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder"
-  ],
-  "alterMin": 8,
-  "alterMax": 11,
-  "termine": [
-   {
-    "start": "2026-12-01T16:30:00+01:00",
-    "ende": "2026-12-01T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-08T16:30:00+01:00",
-    "ende": "2026-12-08T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-15T16:30:00+01:00",
-    "ende": "2026-12-15T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-12T16:30:00+01:00",
-    "ende": "2027-01-12T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-19T16:30:00+01:00",
-    "ende": "2027-01-19T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-26T16:30:00+01:00",
-    "ende": "2027-01-26T18:10:00+01:00"
-   },
-   {
-    "start": "2027-02-02T16:30:00+01:00",
-    "ende": "2027-02-02T18:10:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Scratch"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "ipai:ki-salon-community-event-21",
-  "quelle": "ipai",
-  "titel": "KI SALON COMMUNITY EVENT #21",
-  "teaser": "Treffe die KI-Community bei unserem nächsten KI Salon Event im IPAI SPACES! Für wen ist dieses Event? Das Event ist für jede/n der/die sich für KI interessiert. Egal ob Interessiert/e, Experte, Bürger, Laie. Wir freuen uns über jeden. Zur besseren Planung bitten wir um kostenlose Anmeldung über…",
-  "url": "https://ipai-foundation.ai/event/ki-salon-community-event-21/",
-  "themen": [
-   "ki"
-  ],
-  "art": "veranstaltung",
-  "zielgruppen": [
-   "erwachsene"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-01T17:30:00+01:00",
-    "ende": "2026-12-01T20:30:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "IPAI",
-   "adresse": "Besucherzentrum IPAI, Im Zukunftspark 11/13, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1558958,
-   "lon": 9.207604
-  },
-  "kosten": {
-   "euro": null,
-   "text": "siehe Anbieter"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "KI",
-   "Prompt"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "experimenta:meine-freundin-roxy",
   "quelle": "experimenta",
   "titel": "Meine Freundin Roxy",
@@ -631,6 +489,66 @@
   "alterMax": 16
  },
  {
+  "id": "aim:262420SC",
+  "quelle": "aim",
+  "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
+  "teaser": "Starte deine eigene Weltraummission und lerne, wie Programmieren geht! In unserem Kurs „Visuelle Programmierung mit Scratch – Reise zum Planeten Mars“ lernen Kinder von 8 bis 11 Jahren die Grundlagen des Programmierens. Mit Scratch, einer einfachen und intuitiven Programmiersprache, gestalten sie…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scratch-Reise-zum-Planeten-Mars-811-Jahre/262420SC",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder"
+  ],
+  "alterMin": 8,
+  "alterMax": 11,
+  "termine": [
+   {
+    "start": "2026-12-08T16:30:00+01:00",
+    "ende": "2026-12-08T18:10:00+01:00"
+   },
+   {
+    "start": "2026-12-15T16:30:00+01:00",
+    "ende": "2026-12-15T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-12T16:30:00+01:00",
+    "ende": "2027-01-12T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-19T16:30:00+01:00",
+    "ende": "2027-01-19T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-26T16:30:00+01:00",
+    "ende": "2027-01-26T18:10:00+01:00"
+   },
+   {
+    "start": "2027-02-02T16:30:00+01:00",
+    "ende": "2027-02-02T18:10:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Bildungscampus",
+   "adresse": "Bildungscampus 7, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1480204,
+   "lon": 9.2149954
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "ausgebucht",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Scratch"
+  ],
+  "erstmalsGesehen": "2026-11-15"
+ },
+ {
   "id": "ipai:ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand",
   "quelle": "ipai",
   "titel": "KI SALON IMPULS: Dr. Sebastian Hallensleben – Regulieren wir uns an die Wand?",
@@ -667,6 +585,45 @@
    "AI"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ki-salon-workshop-hallo-chatgpt",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP: Hallo ChatGPT!",
+  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-hallo-chatgpt/",
+  "themen": [
+   "ki"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-01-12T14:00:00+01:00",
+    "ende": "2027-01-12T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "ChatGPT"
+  ],
+  "erstmalsGesehen": "2026-12-01"
  },
  {
   "id": "aim:271410ZGR",
@@ -853,6 +810,45 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "ipai:ki-salon-workshop-was-sieht-ki",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP: Was sieht KI? Moderne Kunst gemeinsam entdecken",
+  "teaser": "Freut euch auf einen Workshop, der Kunst und Künstliche Intelligenz auf Augenhöhe zusammenbringt. Statt eines klassischen Vortrags erwartet euch ein interaktives Experiment: Die KI tritt hier nicht als allwissende Kunstexpertin auf, sondern wird zu einem spannenden Gegenüber, an dem wir unsere…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-was-sieht-ki/",
+  "themen": [
+   "ki"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-01-18T14:00:00+01:00",
+    "ende": "2027-01-18T16:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-01"
+ },
+ {
   "id": "aim:271931",
   "quelle": "aim",
   "titel": "Kinderuni: Wie Mathematik die Welt verbessert",
@@ -1007,6 +1003,43 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "ipai:ki-salon-special-kunstverein-heilbronn-crosslucid",
+  "quelle": "ipai",
+  "titel": "KI SALON SPECIAL @ Kunstverein Heilbronn CROSSLUCID",
+  "teaser": ": Wir starten mit einer Begrüßung und einer kurzen Einführung ins Thema. Anschließend führen uns Matthia Löbke vom Kunstverein Heilbronn und Anna Nerobova von der IPAI Foundation durch die immersiven Arbeiten des Künstlerduos CROSSLUCID: The Way of Flowers: Ein regeneratives, an die Blockchain…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-special-kunstverein-heilbronn-crosslucid/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-01-29T15:00:00+01:00",
+    "ende": "2027-01-29T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "Kunstverein Heilbronn, Allee 28, 74072 Heilbronn",
+   "online": false,
+   "lat": 49.1425208,
+   "lon": 9.223527
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI"
+  ],
+  "erstmalsGesehen": "2026-12-01"
+ },
+ {
   "id": "hdf:261H207008",
   "quelle": "hdf",
   "titel": "Spielerisch mit ScratchJunior eine grünere, saubere Welt programmieren",
@@ -1091,6 +1124,43 @@
    "Unity"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ki-salon-special-kinostar-arthaus-finding-connection",
+  "quelle": "ipai",
+  "titel": "KI SALON SPECIAL @ Kinostar Arthaus „Finding Connection“",
+  "teaser": ": Das Event startet mit einer kurzen Begrüßung und einer Einführung. Anschließend zeigen wir euch den Kinofilm Finding Connection. Im Anschluss an die Filmvorführung gibt es offenen Raum für gemeinsamen Austausch und Diskussionen mit dem Drehbuchautor und Regisseur Florian Karner. Der Film und…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-special-kinostar-arthaus-finding-connection/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-02-03T18:30:00+01:00",
+    "ende": "2027-02-03T20:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "Kinostar Arthaus, Kirchbrunnenstraße 3, 74072 Heilbronn",
+   "online": false,
+   "lat": 49.1415152,
+   "lon": 9.2155893
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI"
+  ],
+  "erstmalsGesehen": "2026-12-01"
  },
  {
   "id": "experimenta:maker-faire",
@@ -1688,6 +1758,43 @@
    "Prompt"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ki-salon-community-event-22",
+  "quelle": "ipai",
+  "titel": "KI SALON COMMUNITY EVENT #22",
+  "teaser": "Treffe die KI-Community bei unserem nächsten KI Salon Event im IPAI SPACES! Für wen ist dieses Event? Das Event ist für jede/n der/die sich für KI interessiert. Egal ob Interessiert/e, Experte, Bürger, Laie. Wir freuen uns über jeden. Zur besseren Planung bitten wir um kostenlose Anmeldung über…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-community-event-22/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-02-23T17:30:00+01:00",
+    "ende": "2027-02-23T20:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "Besucherzentrum IPAI, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI"
+  ],
+  "erstmalsGesehen": "2026-12-01"
  },
  {
   "id": "aim:271410HBL",

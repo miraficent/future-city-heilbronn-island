@@ -42,5 +42,13 @@
   "adresse:Bildungscampus 7, 74076 Heilbronn": {
     "lat": 49.1480204,
     "lon": 9.2149954
+  },
+  "Kirchbrunnenstraße 3, 74072 Heilbronn": {
+    "lat": 49.1415152,
+    "lon": 9.2155893
+  },
+  "Allee 28, 74072 Heilbronn": {
+    "lat": 49.1425208,
+    "lon": 9.223527
   }
 }
