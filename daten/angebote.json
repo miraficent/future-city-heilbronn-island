@@ -1,245 +1,5 @@
 [
  {
-  "id": "experimenta:meine-freundin-roxy",
-  "quelle": "experimenta",
-  "titel": "Meine Freundin Roxy",
-  "teaser": "Als Lizzi einen kaputten Roboter findet, startet für die beiden ein Abenteuer voller Technik, Freundschaft und Neugier. Ab 6 Jahren.",
-  "url": "https://www.experimenta.science/besuchen/veranstaltungskalender/meine-freundin-roxy/",
-  "bild": "https://www.experimenta.science/wp-content/uploads/2025/12/2025-12-17-experimenta-science-dome-meine-freundin-roxy7-1920x1080-1.jpg",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder",
-   "teens"
-  ],
-  "alterMin": 6,
-  "termine": [
-   {
-    "start": "2026-12-02T09:30:00+01:00",
-    "ende": "2026-12-02T10:05:00+01:00"
-   },
-   {
-    "start": "2026-12-05T12:30:00+01:00",
-    "ende": "2026-12-05T13:05:00+01:00"
-   },
-   {
-    "start": "2026-12-06T10:30:00+01:00",
-    "ende": "2026-12-06T11:05:00+01:00"
-   },
-   {
-    "start": "2026-12-10T09:30:00+01:00",
-    "ende": "2026-12-10T10:05:00+01:00"
-   },
-   {
-    "start": "2026-12-19T13:30:00+01:00",
-    "ende": "2026-12-19T14:05:00+01:00"
-   },
-   {
-    "start": "2026-12-20T11:30:00+01:00",
-    "ende": "2026-12-20T12:05:00+01:00"
-   },
-   {
-    "start": "2026-12-21T13:00:00+01:00",
-    "ende": "2026-12-21T13:35:00+01:00"
-   },
-   {
-    "start": "2026-12-23T11:00:00+01:00",
-    "ende": "2026-12-23T11:35:00+01:00"
-   },
-   {
-    "start": "2026-12-27T13:30:00+01:00",
-    "ende": "2026-12-27T14:05:00+01:00"
-   },
-   {
-    "start": "2026-12-29T15:00:00+01:00",
-    "ende": "2026-12-29T15:35:00+01:00"
-   },
-   {
-    "start": "2027-01-05T12:00:00+01:00",
-    "ende": "2027-01-05T12:35:00+01:00"
-   },
-   {
-    "start": "2027-01-07T12:00:00+01:00",
-    "ende": "2027-01-07T12:35:00+01:00"
-   },
-   {
-    "start": "2027-01-09T12:30:00+01:00",
-    "ende": "2027-01-09T13:05:00+01:00"
-   },
-   {
-    "start": "2027-01-10T10:30:00+01:00",
-    "ende": "2027-01-10T11:05:00+01:00"
-   },
-   {
-    "start": "2027-01-13T09:30:00+01:00",
-    "ende": "2027-01-13T10:05:00+01:00"
-   },
-   {
-    "start": "2027-01-17T10:30:00+01:00",
-    "ende": "2027-01-17T11:05:00+01:00"
-   },
-   {
-    "start": "2027-01-19T09:30:00+01:00",
-    "ende": "2027-01-19T10:05:00+01:00"
-   },
-   {
-    "start": "2027-01-23T12:30:00+01:00",
-    "ende": "2027-01-23T13:05:00+01:00"
-   },
-   {
-    "start": "2027-02-07T12:30:00+01:00",
-    "ende": "2027-02-07T13:05:00+01:00"
-   },
-   {
-    "start": "2027-02-08T11:00:00+01:00",
-    "ende": "2027-02-08T11:35:00+01:00"
-   },
-   {
-    "start": "2027-02-10T13:00:00+01:00",
-    "ende": "2027-02-10T13:35:00+01:00"
-   },
-   {
-    "start": "2027-02-14T10:30:00+01:00",
-    "ende": "2027-02-14T11:05:00+01:00"
-   },
-   {
-    "start": "2027-02-20T12:30:00+01:00",
-    "ende": "2027-02-20T13:05:00+01:00"
-   },
-   {
-    "start": "2027-02-28T10:30:00+01:00",
-    "ende": "2027-02-28T11:05:00+01:00"
-   },
-   {
-    "start": "2027-03-18T09:30:00+01:00",
-    "ende": "2027-03-18T10:05:00+01:00"
-   },
-   {
-    "start": "2027-03-24T12:00:00+01:00",
-    "ende": "2027-03-24T12:35:00+01:00"
-   },
-   {
-    "start": "2027-03-25T11:00:00+01:00",
-    "ende": "2027-03-25T11:35:00+01:00"
-   },
-   {
-    "start": "2027-03-28T11:30:00+02:00",
-    "ende": "2027-03-28T12:05:00+02:00"
-   },
-   {
-    "start": "2027-03-31T11:00:00+02:00",
-    "ende": "2027-03-31T11:35:00+02:00"
-   },
-   {
-    "start": "2027-04-04T15:30:00+02:00",
-    "ende": "2027-04-04T16:05:00+02:00"
-   },
-   {
-    "start": "2027-04-06T09:30:00+02:00",
-    "ende": "2027-04-06T10:05:00+02:00"
-   },
-   {
-    "start": "2027-04-17T14:30:00+02:00",
-    "ende": "2027-04-17T15:05:00+02:00"
-   },
-   {
-    "start": "2027-04-23T16:00:00+02:00",
-    "ende": "2027-04-23T16:35:00+02:00"
-   },
-   {
-    "start": "2027-05-03T09:30:00+02:00",
-    "ende": "2027-05-03T10:05:00+02:00"
-   },
-   {
-    "start": "2027-06-14T09:30:00+02:00",
-    "ende": "2027-06-14T10:05:00+02:00"
-   },
-   {
-    "start": "2027-07-13T09:30:00+02:00",
-    "ende": "2027-07-13T10:05:00+02:00"
-   }
-  ],
-  "ort": {
-   "name": "experimenta",
-   "adresse": "Experimenta-Platz, 74072 Heilbronn",
-   "online": false,
-   "lat": 49.1395178,
-   "lon": 9.2161475
-  },
-  "kosten": {
-   "euro": null,
-   "text": "siehe Anbieter"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.5,
-  "ausloeser": [
-   "Roboter"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "aim:262420PY",
-  "quelle": "aim",
-  "titel": "Programmieren lernen mit Python (12–16 Jahre)",
-  "teaser": "Tauche ein in die faszinierende Welt des Programmierens! In unserem Grundkurs „Programmieren lernen mit Python\" entdeckst du, wie du mit einer der vielseitigsten und beliebtesten Programmiersprachen der Welt eigene Programme entwickeln und kreative Projekte umsetzen kannst. Egal, ob du erste…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python-1216-Jahre/262420PY",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "teens"
-  ],
-  "alterMin": 12,
-  "alterMax": 16,
-  "termine": [
-   {
-    "start": "2026-12-02T16:30:00+01:00",
-    "ende": "2026-12-02T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-09T16:30:00+01:00",
-    "ende": "2026-12-09T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-16T16:30:00+01:00",
-    "ende": "2026-12-16T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-13T16:30:00+01:00",
-    "ende": "2027-01-13T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-27T16:30:00+01:00",
-    "ende": "2027-01-27T18:10:00+01:00"
-   },
-   {
-    "start": "2027-02-03T16:30:00+01:00",
-    "ende": "2027-02-03T18:10:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Python"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "aim:262420PCB",
   "quelle": "aim",
   "titel": "Kleine Computer, große Wirkung – Einführung in die Programmierung mit Mikrocontrollern (12–15 Jahre)",
@@ -489,6 +249,182 @@
   "alterMax": 16
  },
  {
+  "id": "experimenta:meine-freundin-roxy",
+  "quelle": "experimenta",
+  "titel": "Meine Freundin Roxy",
+  "teaser": "Als Lizzi einen kaputten Roboter findet, startet für die beiden ein Abenteuer voller Technik, Freundschaft und Neugier. Ab 6 Jahren.",
+  "url": "https://www.experimenta.science/besuchen/veranstaltungskalender/meine-freundin-roxy/",
+  "bild": "https://www.experimenta.science/wp-content/uploads/2025/12/2025-12-17-experimenta-science-dome-meine-freundin-roxy7-1920x1080-1.jpg",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "termine": [
+   {
+    "start": "2026-12-05T12:30:00+01:00",
+    "ende": "2026-12-05T13:05:00+01:00"
+   },
+   {
+    "start": "2026-12-06T10:30:00+01:00",
+    "ende": "2026-12-06T11:05:00+01:00"
+   },
+   {
+    "start": "2026-12-10T09:30:00+01:00",
+    "ende": "2026-12-10T10:05:00+01:00"
+   },
+   {
+    "start": "2026-12-19T13:30:00+01:00",
+    "ende": "2026-12-19T14:05:00+01:00"
+   },
+   {
+    "start": "2026-12-20T11:30:00+01:00",
+    "ende": "2026-12-20T12:05:00+01:00"
+   },
+   {
+    "start": "2026-12-21T13:00:00+01:00",
+    "ende": "2026-12-21T13:35:00+01:00"
+   },
+   {
+    "start": "2026-12-23T11:00:00+01:00",
+    "ende": "2026-12-23T11:35:00+01:00"
+   },
+   {
+    "start": "2026-12-27T13:30:00+01:00",
+    "ende": "2026-12-27T14:05:00+01:00"
+   },
+   {
+    "start": "2026-12-29T15:00:00+01:00",
+    "ende": "2026-12-29T15:35:00+01:00"
+   },
+   {
+    "start": "2027-01-05T12:00:00+01:00",
+    "ende": "2027-01-05T12:35:00+01:00"
+   },
+   {
+    "start": "2027-01-07T12:00:00+01:00",
+    "ende": "2027-01-07T12:35:00+01:00"
+   },
+   {
+    "start": "2027-01-09T12:30:00+01:00",
+    "ende": "2027-01-09T13:05:00+01:00"
+   },
+   {
+    "start": "2027-01-10T10:30:00+01:00",
+    "ende": "2027-01-10T11:05:00+01:00"
+   },
+   {
+    "start": "2027-01-13T09:30:00+01:00",
+    "ende": "2027-01-13T10:05:00+01:00"
+   },
+   {
+    "start": "2027-01-17T10:30:00+01:00",
+    "ende": "2027-01-17T11:05:00+01:00"
+   },
+   {
+    "start": "2027-01-19T09:30:00+01:00",
+    "ende": "2027-01-19T10:05:00+01:00"
+   },
+   {
+    "start": "2027-01-23T12:30:00+01:00",
+    "ende": "2027-01-23T13:05:00+01:00"
+   },
+   {
+    "start": "2027-02-07T12:30:00+01:00",
+    "ende": "2027-02-07T13:05:00+01:00"
+   },
+   {
+    "start": "2027-02-08T11:00:00+01:00",
+    "ende": "2027-02-08T11:35:00+01:00"
+   },
+   {
+    "start": "2027-02-10T13:00:00+01:00",
+    "ende": "2027-02-10T13:35:00+01:00"
+   },
+   {
+    "start": "2027-02-14T10:30:00+01:00",
+    "ende": "2027-02-14T11:05:00+01:00"
+   },
+   {
+    "start": "2027-02-20T12:30:00+01:00",
+    "ende": "2027-02-20T13:05:00+01:00"
+   },
+   {
+    "start": "2027-02-28T10:30:00+01:00",
+    "ende": "2027-02-28T11:05:00+01:00"
+   },
+   {
+    "start": "2027-03-18T09:30:00+01:00",
+    "ende": "2027-03-18T10:05:00+01:00"
+   },
+   {
+    "start": "2027-03-24T12:00:00+01:00",
+    "ende": "2027-03-24T12:35:00+01:00"
+   },
+   {
+    "start": "2027-03-25T11:00:00+01:00",
+    "ende": "2027-03-25T11:35:00+01:00"
+   },
+   {
+    "start": "2027-03-28T11:30:00+02:00",
+    "ende": "2027-03-28T12:05:00+02:00"
+   },
+   {
+    "start": "2027-03-31T11:00:00+02:00",
+    "ende": "2027-03-31T11:35:00+02:00"
+   },
+   {
+    "start": "2027-04-04T15:30:00+02:00",
+    "ende": "2027-04-04T16:05:00+02:00"
+   },
+   {
+    "start": "2027-04-06T09:30:00+02:00",
+    "ende": "2027-04-06T10:05:00+02:00"
+   },
+   {
+    "start": "2027-04-17T14:30:00+02:00",
+    "ende": "2027-04-17T15:05:00+02:00"
+   },
+   {
+    "start": "2027-04-23T16:00:00+02:00",
+    "ende": "2027-04-23T16:35:00+02:00"
+   },
+   {
+    "start": "2027-05-03T09:30:00+02:00",
+    "ende": "2027-05-03T10:05:00+02:00"
+   },
+   {
+    "start": "2027-06-14T09:30:00+02:00",
+    "ende": "2027-06-14T10:05:00+02:00"
+   },
+   {
+    "start": "2027-07-13T09:30:00+02:00",
+    "ende": "2027-07-13T10:05:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "experimenta",
+   "adresse": "Experimenta-Platz, 74072 Heilbronn",
+   "online": false,
+   "lat": 49.1395178,
+   "lon": 9.2161475
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-11-15"
+ },
+ {
   "id": "aim:262420SC",
   "quelle": "aim",
   "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
@@ -583,6 +519,62 @@
   "ausloeser": [
    "KI",
    "AI"
+  ],
+  "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "aim:262420PY",
+  "quelle": "aim",
+  "titel": "Programmieren lernen mit Python (12–16 Jahre)",
+  "teaser": "Tauche ein in die faszinierende Welt des Programmierens! In unserem Grundkurs „Programmieren lernen mit Python\" entdeckst du, wie du mit einer der vielseitigsten und beliebtesten Programmiersprachen der Welt eigene Programme entwickeln und kreative Projekte umsetzen kannst. Egal, ob du erste…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python-1216-Jahre/262420PY",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "teens"
+  ],
+  "alterMin": 12,
+  "alterMax": 16,
+  "termine": [
+   {
+    "start": "2026-12-09T16:30:00+01:00",
+    "ende": "2026-12-09T18:10:00+01:00"
+   },
+   {
+    "start": "2026-12-16T16:30:00+01:00",
+    "ende": "2026-12-16T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-13T16:30:00+01:00",
+    "ende": "2027-01-13T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-27T16:30:00+01:00",
+    "ende": "2027-01-27T18:10:00+01:00"
+   },
+   {
+    "start": "2027-02-03T16:30:00+01:00",
+    "ende": "2027-02-03T18:10:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Bildungscampus",
+   "adresse": "Bildungscampus 7, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1480204,
+   "lon": 9.2149954
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "ausgebucht",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Python"
   ],
   "erstmalsGesehen": "2026-11-15"
  },
@@ -1400,7 +1392,7 @@
    "euro": 60,
    "text": "60 €"
   },
-  "status": "frei",
+  "status": "wenige",
   "sicherheit": 0.9,
   "ausloeser": [
    "Programmier",
@@ -1749,7 +1741,7 @@
    "euro": 0,
    "text": "kostenlos"
   },
-  "status": "frei",
+  "status": "wenige",
   "sicherheit": 0.9,
   "ausloeser": [
    "KI",
@@ -3378,5 +3370,40 @@
    "Maker"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:271H507002",
+  "quelle": "hdf",
+  "titel": "START NOW. Impulse für den Beruf - LIVE ONLINE",
+  "teaser": "Computer, Bewerbung, KI - schaffe ich das? Sie möchten nach einer Familienauszeit beruflich wieder einsteigen, sich neu orientieren oder herausfinden, welche beruflichen Möglichkeiten zu Ihrer Lebenssituation passen? START NOW bietet Ihnen einmal im Monat Raum für neue Impulse, persönliche Fragen…",
+  "url": "https://hdf-hn.de/kurs/start-now-impulse-fuer-den-beruf-live-online-271H507002/",
+  "themen": [
+   "ki"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "familien"
+  ],
+  "termine": [
+   {
+    "start": "2027-10-19T10:30:00+02:00",
+    "ende": "2027-10-19T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Haus der Familie",
+   "adresse": "online",
+   "online": true
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "KI"
+  ],
+  "erstmalsGesehen": "2026-12-03"
  }
 ]

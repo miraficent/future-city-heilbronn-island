@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-01T20:22:54.371Z",
+  "erstellt": "2026-12-03T01:33:46.356Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -19,7 +19,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 239008
+      "dauerMs": 230989
     },
     {
       "quelle": "experimenta",
@@ -31,40 +31,38 @@
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1561
+      "dauerMs": 1536
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 507,
-      "anzahlAufgenommen": 14,
-      "neu": [],
+      "anzahlRoh": 511,
+      "anzahlAufgenommen": 15,
+      "neu": [
+        "hdf:271H507002"
+      ],
       "unsicher": [
         "hdf:261H116303",
         "hdf:272H116101",
         "hdf:272H114102",
         "hdf:272H114201",
-        "hdf:272H116103"
+        "hdf:272H116103",
+        "hdf:271H507002"
       ],
-      "dauerMs": 14446
+      "dauerMs": 13872
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
-      "ok": true,
-      "anzahlRoh": 46,
-      "anzahlAufgenommen": 6,
-      "neu": [
-        "ipai:ki-salon-community-event-22",
-        "ipai:ki-salon-special-kinostar-arthaus-finding-connection",
-        "ipai:ki-salon-special-kunstverein-heilbronn-crosslucid",
-        "ipai:ki-salon-workshop-was-sieht-ki",
-        "ipai:ki-salon-workshop-hallo-chatgpt"
-      ],
+      "ok": false,
+      "fehler": "HTTP 404 für https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt/",
+      "anzahlRoh": 0,
+      "anzahlAufgenommen": 0,
+      "neu": [],
       "unsicher": [],
-      "dauerMs": 52518
+      "dauerMs": 43614
     }
   ],
-  "gesamt": 67
+  "gesamt": 68
 }
