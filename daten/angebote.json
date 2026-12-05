@@ -1,49 +1,5 @@
 [
  {
-  "id": "aim:262420PCB",
-  "quelle": "aim",
-  "titel": "Kleine Computer, große Wirkung – Einführung in die Programmierung mit Mikrocontrollern (12–15 Jahre)",
-  "teaser": "Wie bringt man ein kleines Licht zum Blinken? Wie merkt ein Computer, dass du einen Knopf gedrückt hast? Und wie kann ein kleines Messgerät dabei helfen, unser Wasser zu untersuchen? In diesem Kurs probierst du genau das aus. Dazu arbeitest du mit einem kleinen Computer, einem Mikrocontroller…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Einfuehrung-in-die-Programmierung-mit-Mikrocontrollern-1215-Jahre/262420PCB",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "teens"
-  ],
-  "alterMin": 12,
-  "alterMax": 15,
-  "termine": [
-   {
-    "start": "2026-12-04T16:30:00+01:00",
-    "ende": "2026-12-04T18:00:00+01:00"
-   },
-   {
-    "start": "2026-12-11T16:30:00+01:00",
-    "ende": "2026-12-11T18:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Mikrocontroller"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "aim:262993CHNB",
   "quelle": "aim",
   "titel": "Juniorakademie: Blockchain, Bitcoin & NFTs – Hype oder echte Innovation? (Kl. 10-13)",
@@ -76,7 +32,7 @@
    "euro": 0,
    "text": "kostenlos"
   },
-  "status": "frei",
+  "status": "ausgebucht",
   "sicherheit": 0.5,
   "ausloeser": [
    "Gaming"
@@ -120,49 +76,6 @@
   "ausloeser": [
    "KI",
    "künstliche Intelligenz"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "hdf:261H207006",
-  "quelle": "hdf",
-  "titel": "Märchenhaft mit ScratchJunior eine Geschichte programmieren: Das mutige Tier",
-  "teaser": "Ein Workshop für Kinder (4 bis 7 Jahre) mit Begleitperson In diesem Workshop machen wir es uns zuerst gemütlich und lauschen einem spannenden Märchen – voller Tiere, Abenteuer und einer kleinen Portion Mut. Anschließend verwandeln wir die Geschichte gemeinsam mit ScratchJunior, einer kindgerechten…",
-  "url": "https://hdf-hn.de/kurs/maerchenhaft-mit-scratchjunior-eine-geschichte-programmieren-das-mutige-tier-261H207006/",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder",
-   "eltern",
-   "teens",
-   "familien"
-  ],
-  "alterMin": 4,
-  "alterMax": 7,
-  "termine": [
-   {
-    "start": "2026-12-05T09:30:00+01:00",
-    "ende": "2026-12-05T11:30:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Heilbronn",
-   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
-   "online": false,
-   "lat": 49.1453958,
-   "lon": 9.2089472
-  },
-  "kosten": {
-   "euro": 10,
-   "text": "10 €"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Scratch"
   ],
   "erstmalsGesehen": "2026-11-15"
  },
@@ -583,6 +496,46 @@
   "ausloeser": [
    "Programmier",
    "Python"
+  ],
+  "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "aim:262420PCB",
+  "quelle": "aim",
+  "titel": "Kleine Computer, große Wirkung – Einführung in die Programmierung mit Mikrocontrollern (12–15 Jahre)",
+  "teaser": "Wie bringt man ein kleines Licht zum Blinken? Wie merkt ein Computer, dass du einen Knopf gedrückt hast? Und wie kann ein kleines Messgerät dabei helfen, unser Wasser zu untersuchen? In diesem Kurs probierst du genau das aus. Dazu arbeitest du mit einem kleinen Computer, einem Mikrocontroller…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Einfuehrung-in-die-Programmierung-mit-Mikrocontrollern-1215-Jahre/262420PCB",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "teens"
+  ],
+  "alterMin": 12,
+  "alterMax": 15,
+  "termine": [
+   {
+    "start": "2026-12-11T16:30:00+01:00",
+    "ende": "2026-12-11T18:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Bildungscampus",
+   "adresse": "Bildungscampus 7, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1480204,
+   "lon": 9.2149954
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "ausgebucht",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Mikrocontroller"
   ],
   "erstmalsGesehen": "2026-11-15"
  },
