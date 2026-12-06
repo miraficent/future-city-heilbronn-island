@@ -1,24 +1,43 @@
 [
  {
-  "id": "aim:262993CHNB",
+  "id": "aim:262420SC",
   "quelle": "aim",
-  "titel": "Juniorakademie: Blockchain, Bitcoin & NFTs – Hype oder echte Innovation? (Kl. 10-13)",
-  "teaser": "Diese Veranstaltung richtet sich an Juniorstudierende der Klassen 10 bis 13. Die Juniorakademie ist das Stipendienprogramm der aim Heilbronn. Um an Juniorakademie-Kursen teilnehmen zu können, ist das Durchlaufen eines Bewerbungsprozesses notwendig. Interessierte Schüler und Schülerinnen können…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Blockchain-Bitcoin-NFTs-Kl-10-13/262993CHNB",
+  "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
+  "teaser": "Starte deine eigene Weltraummission und lerne, wie Programmieren geht! In unserem Kurs „Visuelle Programmierung mit Scratch – Reise zum Planeten Mars“ lernen Kinder von 8 bis 11 Jahren die Grundlagen des Programmierens. Mit Scratch, einer einfachen und intuitiven Programmiersprache, gestalten sie…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scratch-Reise-zum-Planeten-Mars-811-Jahre/262420SC",
   "themen": [
-   "gaming"
+   "coding"
   ],
   "art": "kurs",
   "zielgruppen": [
-   "teens",
-   "erwachsene"
+   "kinder"
   ],
-  "alterMin": 15,
-  "alterMax": 18,
+  "alterMin": 8,
+  "alterMax": 11,
   "termine": [
    {
-    "start": "2026-12-05T09:00:00+01:00",
-    "ende": "2026-12-05T16:00:00+01:00"
+    "start": "2026-12-08T16:30:00+01:00",
+    "ende": "2026-12-08T18:10:00+01:00"
+   },
+   {
+    "start": "2026-12-15T16:30:00+01:00",
+    "ende": "2026-12-15T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-12T16:30:00+01:00",
+    "ende": "2027-01-12T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-19T16:30:00+01:00",
+    "ende": "2027-01-19T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-26T16:30:00+01:00",
+    "ende": "2027-01-26T18:10:00+01:00"
+   },
+   {
+    "start": "2027-02-02T16:30:00+01:00",
+    "ende": "2027-02-02T18:10:00+01:00"
    }
   ],
   "ort": {
@@ -33,31 +52,86 @@
    "text": "kostenlos"
   },
   "status": "ausgebucht",
-  "sicherheit": 0.5,
+  "sicherheit": 0.9,
   "ausloeser": [
-   "Gaming"
+   "Programmier",
+   "Scratch"
   ],
   "erstmalsGesehen": "2026-11-15"
  },
  {
-  "id": "aim:262993JLKK",
-  "quelle": "aim",
-  "titel": "Juniorakademie: Kreativ mit KI – Ideen, Texte und Bilder gestalten (Kl. 9-10)",
-  "teaser": "Diese Veranstaltung richtet sich an Juniorstudierende der Klassen 9 und 10. Die Juniorakademie ist das Stipendienprogramm der aim Heilbronn. Um an Juniorakademie-Kursen teilnehmen zu können, ist das Durchlaufen eines Bewerbungsprozesses notwendig. Interessierte Schüler und Schülerinnen können sich…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Kreativ-mit-KI-Ideen-Texte-und-Bilder-gestalten-Kl-9-10/262993JLKK",
+  "id": "ipai:ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand",
+  "quelle": "ipai",
+  "titel": "KI SALON IMPULS: Dr. Sebastian Hallensleben – Regulieren wir uns an die Wand?",
+  "teaser": ": Einlass & Ankommen: Ab 18:00 Uhr im Raum Grace Hopper Keynote: Dr. Sebastian Hallensleben gibt Einblicke in die Standardisierung der EU-KI-Verordnung, Qualitätsmetriken und den Mut zur sachlichen KI-Bewertung Fragen & Austausch: Raum für eure Fragen und eine offene Diskussion mit dem Speaker, um…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand/",
   "themen": [
    "ki"
   ],
+  "art": "vortrag",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2026-12-08T18:30:00+01:00",
+    "ende": "2026-12-08T20:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "Besucherzentrum IPAI, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "AI"
+  ],
+  "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "aim:262420PY",
+  "quelle": "aim",
+  "titel": "Programmieren lernen mit Python (12–16 Jahre)",
+  "teaser": "Tauche ein in die faszinierende Welt des Programmierens! In unserem Grundkurs „Programmieren lernen mit Python\" entdeckst du, wie du mit einer der vielseitigsten und beliebtesten Programmiersprachen der Welt eigene Programme entwickeln und kreative Projekte umsetzen kannst. Egal, ob du erste…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python-1216-Jahre/262420PY",
+  "themen": [
+   "coding"
+  ],
   "art": "kurs",
   "zielgruppen": [
    "teens"
   ],
-  "alterMin": 14,
-  "alterMax": 15,
+  "alterMin": 12,
+  "alterMax": 16,
   "termine": [
    {
-    "start": "2026-12-05T09:00:00+01:00",
-    "ende": "2026-12-05T16:00:00+01:00"
+    "start": "2026-12-09T16:30:00+01:00",
+    "ende": "2026-12-09T18:10:00+01:00"
+   },
+   {
+    "start": "2026-12-16T16:30:00+01:00",
+    "ende": "2026-12-16T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-13T16:30:00+01:00",
+    "ende": "2027-01-13T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-27T16:30:00+01:00",
+    "ende": "2027-01-27T18:10:00+01:00"
+   },
+   {
+    "start": "2027-02-03T16:30:00+01:00",
+    "ende": "2027-02-03T18:10:00+01:00"
    }
   ],
   "ort": {
@@ -74,92 +148,10 @@
   "status": "ausgebucht",
   "sicherheit": 0.9,
   "ausloeser": [
-   "KI",
-   "künstliche Intelligenz"
+   "Programmier",
+   "Python"
   ],
   "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "experimenta:first-lego-league-explore-ausstellung",
-  "quelle": "experimenta",
-  "titel": "First Lego League Explore – Ausstellung",
-  "teaser": "In der aktuellen Saison begeben sich Kinder im Alter von 6 bis 10 Jahren bei der First Lego League (FLL) Explore in die Vielfalt globaler Naturlandschaften. Die Saison BIOGLOW™ führt Teams in die faszinierenden Ökosysteme unserer Erde. Im Mittelpunkt stehen die Wechselwirkungen zwischen Natur…",
-  "url": "https://www.experimenta.science/besuchen/veranstaltungskalender/first-lego-league-explore-ausstellung/",
-  "bild": "https://www.experimenta.science/wp-content/uploads/2024/09/2025-10-22-experimenta-veranstaltung-first-lego-league-explore.jpg",
-  "themen": [
-   "coding"
-  ],
-  "art": "veranstaltung",
-  "zielgruppen": [
-   "kinder",
-   "familien"
-  ],
-  "alterMin": 6,
-  "alterMax": 10,
-  "termine": [
-   {
-    "start": "2026-12-05T11:00:00+01:00",
-    "ende": "2026-12-05T16:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "experimenta",
-   "adresse": "Experimenta-Platz, 74072 Heilbronn",
-   "online": false,
-   "lat": 49.1395178,
-   "lon": 9.2161475
-  },
-  "kosten": {
-   "euro": null,
-   "text": "siehe Anbieter"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Lego League"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "experimenta:first-lego-league-regionalwettbewerb-heilbronn",
-  "quelle": "experimenta",
-  "titel": "First Lego League Challenge – Regionalwettbewerb Heilbronn",
-  "teaser": "Faszinierende Naturphänomene, neue Entdeckungen und innovative Forschungsmethoden: Unter dem Motto „BIOGLOW“ nimmt die First Lego League (FLL) Challenge in dieser Saison mit auf eine Reise durch die vielfältigen Ökosysteme unserer Erde.",
-  "url": "https://www.experimenta.science/besuchen/veranstaltungskalender/first-lego-league-regionalwettbewerb-heilbronn/",
-  "bild": "https://www.experimenta.science/wp-content/uploads/2024/09/2025-10-22-experimenta-veranstaltung-first-lego-league-challenge.jpg",
-  "themen": [
-   "coding"
-  ],
-  "art": "veranstaltung",
-  "zielgruppen": [
-   "kinder",
-   "teens"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-05T11:00:00+01:00",
-    "ende": "2026-12-05T17:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "experimenta",
-   "adresse": "Experimenta-Platz, 74072 Heilbronn",
-   "online": false,
-   "lat": 49.1395178,
-   "lon": 9.2161475
-  },
-  "kosten": {
-   "euro": null,
-   "text": "siehe Anbieter"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Lego League"
-  ],
-  "erstmalsGesehen": "2026-11-15",
-  "alterMin": 9,
-  "alterMax": 16
  },
  {
   "id": "experimenta:meine-freundin-roxy",
@@ -178,14 +170,6 @@
   ],
   "alterMin": 6,
   "termine": [
-   {
-    "start": "2026-12-05T12:30:00+01:00",
-    "ende": "2026-12-05T13:05:00+01:00"
-   },
-   {
-    "start": "2026-12-06T10:30:00+01:00",
-    "ende": "2026-12-06T11:05:00+01:00"
-   },
    {
     "start": "2026-12-10T09:30:00+01:00",
     "ende": "2026-12-10T10:05:00+01:00"
@@ -342,160 +326,6 @@
   "sicherheit": 0.5,
   "ausloeser": [
    "Roboter"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "aim:262420SC",
-  "quelle": "aim",
-  "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
-  "teaser": "Starte deine eigene Weltraummission und lerne, wie Programmieren geht! In unserem Kurs „Visuelle Programmierung mit Scratch – Reise zum Planeten Mars“ lernen Kinder von 8 bis 11 Jahren die Grundlagen des Programmierens. Mit Scratch, einer einfachen und intuitiven Programmiersprache, gestalten sie…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scratch-Reise-zum-Planeten-Mars-811-Jahre/262420SC",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder"
-  ],
-  "alterMin": 8,
-  "alterMax": 11,
-  "termine": [
-   {
-    "start": "2026-12-08T16:30:00+01:00",
-    "ende": "2026-12-08T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-15T16:30:00+01:00",
-    "ende": "2026-12-15T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-12T16:30:00+01:00",
-    "ende": "2027-01-12T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-19T16:30:00+01:00",
-    "ende": "2027-01-19T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-26T16:30:00+01:00",
-    "ende": "2027-01-26T18:10:00+01:00"
-   },
-   {
-    "start": "2027-02-02T16:30:00+01:00",
-    "ende": "2027-02-02T18:10:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Scratch"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "ipai:ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand",
-  "quelle": "ipai",
-  "titel": "KI SALON IMPULS: Dr. Sebastian Hallensleben – Regulieren wir uns an die Wand?",
-  "teaser": ": Einlass & Ankommen: Ab 18:00 Uhr im Raum Grace Hopper Keynote: Dr. Sebastian Hallensleben gibt Einblicke in die Standardisierung der EU-KI-Verordnung, Qualitätsmetriken und den Mut zur sachlichen KI-Bewertung Fragen & Austausch: Raum für eure Fragen und eine offene Diskussion mit dem Speaker, um…",
-  "url": "https://ipai-foundation.ai/event/ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand/",
-  "themen": [
-   "ki"
-  ],
-  "art": "vortrag",
-  "zielgruppen": [
-   "erwachsene"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-08T18:30:00+01:00",
-    "ende": "2026-12-08T20:30:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "IPAI",
-   "adresse": "Besucherzentrum IPAI, Im Zukunftspark 11/13, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1558958,
-   "lon": 9.207604
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "KI",
-   "AI"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "aim:262420PY",
-  "quelle": "aim",
-  "titel": "Programmieren lernen mit Python (12–16 Jahre)",
-  "teaser": "Tauche ein in die faszinierende Welt des Programmierens! In unserem Grundkurs „Programmieren lernen mit Python\" entdeckst du, wie du mit einer der vielseitigsten und beliebtesten Programmiersprachen der Welt eigene Programme entwickeln und kreative Projekte umsetzen kannst. Egal, ob du erste…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python-1216-Jahre/262420PY",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "teens"
-  ],
-  "alterMin": 12,
-  "alterMax": 16,
-  "termine": [
-   {
-    "start": "2026-12-09T16:30:00+01:00",
-    "ende": "2026-12-09T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-16T16:30:00+01:00",
-    "ende": "2026-12-16T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-13T16:30:00+01:00",
-    "ende": "2027-01-13T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-27T16:30:00+01:00",
-    "ende": "2027-01-27T18:10:00+01:00"
-   },
-   {
-    "start": "2027-02-03T16:30:00+01:00",
-    "ende": "2027-02-03T18:10:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Python"
   ],
   "erstmalsGesehen": "2026-11-15"
  },

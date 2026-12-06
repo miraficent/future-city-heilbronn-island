@@ -1,43 +1,42 @@
 {
-  "erstellt": "2026-12-05T11:29:05.021Z",
+  "erstellt": "2026-12-06T11:21:19.299Z",
   "lesemodus": "live",
   "quellen": [
     {
       "quelle": "aim",
       "name": "aim – Akademie für Innovative Bildung und Management",
       "ok": true,
-      "anzahlRoh": 102,
-      "anzahlAufgenommen": 43,
+      "anzahlRoh": 91,
+      "anzahlAufgenommen": 41,
       "neu": [],
       "unsicher": [
         "aim:271931",
         "aim:271410PM",
         "aim:271470IN",
-        "aim:262993CHNB",
         "aim:271992BBMM",
         "aim:271993SDMO",
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 226016
+      "dauerMs": 196414
     },
     {
       "quelle": "experimenta",
       "name": "experimenta – Das Science Center",
       "ok": true,
-      "anzahlRoh": 39,
-      "anzahlAufgenommen": 4,
+      "anzahlRoh": 37,
+      "anzahlAufgenommen": 2,
       "neu": [],
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1228
+      "dauerMs": 1821
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 500,
+      "anzahlRoh": 496,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -48,7 +47,7 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 12112
+      "dauerMs": 12054
     },
     {
       "quelle": "ipai",
@@ -59,8 +58,8 @@
       "anzahlAufgenommen": 0,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 61335
+      "dauerMs": 57221
     }
   ],
-  "gesamt": 67
+  "gesamt": 63
 }

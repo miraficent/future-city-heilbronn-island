@@ -7,43 +7,8 @@ X-WR-CALNAME:Coding & Robotik für Kinder – COSMOS-Entdecker
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:experimenta-first-lego-league-explore-ausstellung-20261205T100000Z@cosm
- os-entdecker
-DTSTAMP:20261205T113405Z
-DTSTART:20261205T100000Z
-DTEND:20261205T150000Z
-SUMMARY:First Lego League Explore – Ausstellung
-DESCRIPTION:In der aktuellen Saison begeben sich Kinder im Alter von 6 bis 
- 10 Jahren bei der First Lego League (FLL) Explore in die Vielfalt globaler
-  Naturlandschaften. Die Saison BIOGLOW™ führt Teams in die faszinierend
- en Ökosysteme unserer Erde. Im Mittelpunkt stehen die Wechselwirkungen zw
- ischen Natur…\n\nKosten: siehe Anbieter\nInfos und Anmeldung: https://ww
- w.experimenta.science/besuchen/veranstaltungskalender/first-lego-league-ex
- plore-ausstellung/
-LOCATION:Experimenta-Platz\, 74072 Heilbronn
-URL:https://www.experimenta.science/besuchen/veranstaltungskalender/first-l
- ego-league-explore-ausstellung/
-END:VEVENT
-BEGIN:VEVENT
-UID:experimenta-first-lego-league-regionalwettbewerb-heilbronn-20261205T100
- 000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
-DTSTART:20261205T100000Z
-DTEND:20261205T160000Z
-SUMMARY:First Lego League Challenge – Regionalwettbewerb Heilbronn
-DESCRIPTION:Faszinierende Naturphänomene\, neue Entdeckungen und innovativ
- e Forschungsmethoden: Unter dem Motto „BIOGLOW“ nimmt die First Lego L
- eague (FLL) Challenge in dieser Saison mit auf eine Reise durch die vielf
- ältigen Ökosysteme unserer Erde.\n\nKosten: siehe Anbieter\nInfos und An
- meldung: https://www.experimenta.science/besuchen/veranstaltungskalender/f
- irst-lego-league-regionalwettbewerb-heilbronn/
-LOCATION:Experimenta-Platz\, 74072 Heilbronn
-URL:https://www.experimenta.science/besuchen/veranstaltungskalender/first-l
- ego-league-regionalwettbewerb-heilbronn/
-END:VEVENT
-BEGIN:VEVENT
 UID:aim-262420SC-20261208T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20261208T153000Z
 DTEND:20261208T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -61,7 +26,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20261215T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20261215T153000Z
 DTEND:20261215T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -79,7 +44,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270112T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270112T153000Z
 DTEND:20270112T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -97,7 +62,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270119T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270119T153000Z
 DTEND:20270119T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -115,7 +80,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270126T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270126T153000Z
 DTEND:20270126T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -133,7 +98,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270202T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270202T153000Z
 DTEND:20270202T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -151,7 +116,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207007-20270116T090000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270116T090000Z
 DTEND:20270116T103000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -167,7 +132,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207007-20270123T090000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -183,7 +148,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207016-20270116T113000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270116T113000Z
 DTEND:20270116T130000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -199,7 +164,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207016-20270123T113000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270123T113000Z
 DTEND:20270123T130000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -215,7 +180,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207017-20270116T133000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270116T133000Z
 DTEND:20270116T150000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -231,7 +196,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207017-20270123T133000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270123T133000Z
 DTEND:20270123T150000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -247,7 +212,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207008-20270130T083000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270130T083000Z
 DTEND:20270130T103000Z
 SUMMARY:Spielerisch mit ScratchJunior eine grünere\, saubere Welt programm
@@ -265,7 +230,7 @@ URL:https://hdf-hn.de/kurs/spielerisch-mit-scratchjunior-eine-gruenere-saub
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270211T080000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270211T080000Z
 DTEND:20270211T090000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -283,7 +248,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270211T090000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270211T090000Z
 DTEND:20270211T113000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -301,7 +266,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270212T080000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270212T080000Z
 DTEND:20270212T090000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -319,7 +284,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270212T090000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270212T090000Z
 DTEND:20270212T113000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -337,7 +302,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305006-20270213T090000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270213T090000Z
 DTEND:20270213T120000Z
 SUMMARY:KinderFerienBox: Programmieren Lernen - Scratch
@@ -353,7 +318,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-programmieren-lernen-scratch-261
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK1-20270217T140000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270217T140000Z
 DTEND:20270217T153000Z
 SUMMARY:Robotik zum Anfassen 1 – analoges Programmieren ganz ohne Bildsch
@@ -371,7 +336,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-1-analoges
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK1-20270224T140000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270224T140000Z
 DTEND:20270224T153000Z
 SUMMARY:Robotik zum Anfassen 1 – analoges Programmieren ganz ohne Bildsch
@@ -389,7 +354,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-1-analoges
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK1-20270303T140000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270303T140000Z
 DTEND:20270303T153000Z
 SUMMARY:Robotik zum Anfassen 1 – analoges Programmieren ganz ohne Bildsch
@@ -407,7 +372,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-1-analoges
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270223T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270223T153000Z
 DTEND:20270223T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -425,7 +390,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270302T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270302T153000Z
 DTEND:20270302T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -443,7 +408,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270309T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270309T153000Z
 DTEND:20270309T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -461,7 +426,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270316T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270316T153000Z
 DTEND:20270316T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -479,7 +444,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270323T153000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270323T153000Z
 DTEND:20270323T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -497,7 +462,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270406T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270406T143000Z
 DTEND:20270406T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -515,7 +480,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270413T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270413T143000Z
 DTEND:20270413T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -533,7 +498,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270420T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270420T143000Z
 DTEND:20270420T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -551,7 +516,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270427T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270427T143000Z
 DTEND:20270427T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -569,7 +534,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270504T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270504T143000Z
 DTEND:20270504T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -587,7 +552,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270511T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270511T143000Z
 DTEND:20270511T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -605,7 +570,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270601T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270601T143000Z
 DTEND:20270601T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -623,7 +588,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270615T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270615T143000Z
 DTEND:20270615T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -641,7 +606,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270622T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270622T143000Z
 DTEND:20270622T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -659,7 +624,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270629T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270629T143000Z
 DTEND:20270629T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -677,7 +642,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270706T143000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270706T143000Z
 DTEND:20270706T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -695,7 +660,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK2-20270407T130000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270407T130000Z
 DTEND:20270407T143000Z
 SUMMARY:Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programm
@@ -713,7 +678,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-2vom-analo
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK2-20270414T130000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270414T130000Z
 DTEND:20270414T143000Z
 SUMMARY:Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programm
@@ -731,7 +696,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-2vom-analo
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK2-20270421T130000Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270421T130000Z
 DTEND:20270421T143000Z
 SUMMARY:Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programm
@@ -749,7 +714,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-2vom-analo
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270423T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270423T124500Z
 DTEND:20270423T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -766,7 +731,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270430T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270430T124500Z
 DTEND:20270430T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -783,7 +748,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270507T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270507T124500Z
 DTEND:20270507T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -800,7 +765,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270514T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270514T124500Z
 DTEND:20270514T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -817,7 +782,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270604T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270604T124500Z
 DTEND:20270604T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -834,7 +799,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270611T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270611T124500Z
 DTEND:20270611T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -851,7 +816,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270618T124500Z@cosmos-entdecker
-DTSTAMP:20261205T113405Z
+DTSTAMP:20261206T112546Z
 DTSTART:20270618T124500Z
 DTEND:20270618T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
