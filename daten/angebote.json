@@ -1,5 +1,44 @@
 [
  {
+  "id": "ipai:ipai-living-room-weihnachtsmarkt",
+  "quelle": "ipai",
+  "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
+  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
+  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2026-12-07T11:30:00+01:00",
+    "ende": "2026-12-07T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.7,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "ChatGPT"
+  ],
+  "erstmalsGesehen": "2026-12-07"
+ },
+ {
   "id": "aim:262420SC",
   "quelle": "aim",
   "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",

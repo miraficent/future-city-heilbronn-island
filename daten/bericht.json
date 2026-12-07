@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-06T11:21:19.299Z",
+  "erstellt": "2026-12-07T12:38:08.445Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 196414
+      "dauerMs": 188032
     },
     {
       "quelle": "experimenta",
@@ -30,13 +30,13 @@
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1821
+      "dauerMs": 1153
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 496,
+      "anzahlRoh": 497,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -47,19 +47,20 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 12054
+      "dauerMs": 12416
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
-      "ok": false,
-      "fehler": "HTTP 404 für https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt/",
-      "anzahlRoh": 0,
-      "anzahlAufgenommen": 0,
-      "neu": [],
+      "ok": true,
+      "anzahlRoh": 47,
+      "anzahlAufgenommen": 7,
+      "neu": [
+        "ipai:ipai-living-room-weihnachtsmarkt"
+      ],
       "unsicher": [],
-      "dauerMs": 57221
+      "dauerMs": 71960
     }
   ],
-  "gesamt": 63
+  "gesamt": 64
 }
