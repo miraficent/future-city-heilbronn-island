@@ -1,10 +1,10 @@
 [
  {
-  "id": "ipai:ipai-living-room-weihnachtsmarkt",
+  "id": "ipai:ipai-living-room-weihnachtsmarkt-2",
   "quelle": "ipai",
   "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
   "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
-  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt/",
+  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt-2/",
   "themen": [
    "ki"
   ],
@@ -14,8 +14,8 @@
   ],
   "termine": [
    {
-    "start": "2026-12-07T11:30:00+01:00",
-    "ende": "2026-12-07T17:00:00+01:00"
+    "start": "2026-12-08T11:30:00+01:00",
+    "ende": "2026-12-08T17:00:00+01:00"
    }
   ],
   "ort": {
@@ -36,7 +36,7 @@
    "AI",
    "ChatGPT"
   ],
-  "erstmalsGesehen": "2026-12-07"
+  "erstmalsGesehen": "2026-12-08"
  },
  {
   "id": "aim:262420SC",
@@ -135,6 +135,45 @@
    "AI"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ipai-living-room-weihnachtsmarkt",
+  "quelle": "ipai",
+  "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
+  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
+  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2026-12-09T11:30:00+01:00",
+    "ende": "2026-12-09T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.7,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "ChatGPT"
+  ],
+  "erstmalsGesehen": "2026-12-07"
  },
  {
   "id": "aim:262420PY",
@@ -367,6 +406,84 @@
    "Roboter"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ipai-living-room-weihnachtsmarkt-3",
+  "quelle": "ipai",
+  "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
+  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
+  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt-3/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2026-12-10T11:30:00+01:00",
+    "ende": "2026-12-10T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.7,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "ChatGPT"
+  ],
+  "erstmalsGesehen": "2026-12-08"
+ },
+ {
+  "id": "ipai:ipai-living-room-weihnachtsmarkt-4",
+  "quelle": "ipai",
+  "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
+  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
+  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt-4/",
+  "themen": [
+   "ki"
+  ],
+  "art": "veranstaltung",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2026-12-11T11:30:00+01:00",
+    "ende": "2026-12-11T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.7,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "ChatGPT"
+  ],
+  "erstmalsGesehen": "2026-12-08"
  },
  {
   "id": "aim:262420PCB",

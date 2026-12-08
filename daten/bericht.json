@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-07T12:38:08.445Z",
+  "erstellt": "2026-12-08T13:55:42.527Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 188032
+      "dauerMs": 197748
     },
     {
       "quelle": "experimenta",
@@ -30,13 +30,13 @@
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1153
+      "dauerMs": 1361
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 497,
+      "anzahlRoh": 496,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -47,20 +47,22 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 12416
+      "dauerMs": 12902
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
       "ok": true,
-      "anzahlRoh": 47,
-      "anzahlAufgenommen": 7,
+      "anzahlRoh": 50,
+      "anzahlAufgenommen": 10,
       "neu": [
-        "ipai:ipai-living-room-weihnachtsmarkt"
+        "ipai:ipai-living-room-weihnachtsmarkt-2",
+        "ipai:ipai-living-room-weihnachtsmarkt-3",
+        "ipai:ipai-living-room-weihnachtsmarkt-4"
       ],
       "unsicher": [],
-      "dauerMs": 71960
+      "dauerMs": 53867
     }
   ],
-  "gesamt": 64
+  "gesamt": 67
 }
