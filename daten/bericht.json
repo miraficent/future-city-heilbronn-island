@@ -1,14 +1,16 @@
 {
-  "erstellt": "2026-12-08T13:55:42.527Z",
+  "erstellt": "2026-12-09T15:54:40.417Z",
   "lesemodus": "live",
   "quellen": [
     {
       "quelle": "aim",
       "name": "aim – Akademie für Innovative Bildung und Management",
       "ok": true,
-      "anzahlRoh": 91,
-      "anzahlAufgenommen": 41,
-      "neu": [],
+      "anzahlRoh": 92,
+      "anzahlAufgenommen": 42,
+      "neu": [
+        "aim:271410LQR"
+      ],
       "unsicher": [
         "aim:271931",
         "aim:271410PM",
@@ -18,25 +20,25 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 197748
+      "dauerMs": 199117
     },
     {
       "quelle": "experimenta",
       "name": "experimenta – Das Science Center",
       "ok": true,
-      "anzahlRoh": 37,
+      "anzahlRoh": 38,
       "anzahlAufgenommen": 2,
       "neu": [],
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1361
+      "dauerMs": 1196
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 496,
+      "anzahlRoh": 488,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -47,22 +49,18 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 12902
+      "dauerMs": 10607
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
       "ok": true,
       "anzahlRoh": 50,
-      "anzahlAufgenommen": 10,
-      "neu": [
-        "ipai:ipai-living-room-weihnachtsmarkt-2",
-        "ipai:ipai-living-room-weihnachtsmarkt-3",
-        "ipai:ipai-living-room-weihnachtsmarkt-4"
-      ],
+      "anzahlAufgenommen": 8,
+      "neu": [],
       "unsicher": [],
-      "dauerMs": 53867
+      "dauerMs": 62611
     }
   ],
-  "gesamt": 67
+  "gesamt": 66
 }

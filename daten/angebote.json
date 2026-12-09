@@ -1,142 +1,5 @@
 [
  {
-  "id": "ipai:ipai-living-room-weihnachtsmarkt-2",
-  "quelle": "ipai",
-  "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
-  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
-  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt-2/",
-  "themen": [
-   "ki"
-  ],
-  "art": "veranstaltung",
-  "zielgruppen": [
-   "erwachsene"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-08T11:30:00+01:00",
-    "ende": "2026-12-08T17:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "IPAI",
-   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1558958,
-   "lon": 9.207604
-  },
-  "kosten": {
-   "euro": null,
-   "text": "siehe Anbieter"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.7,
-  "ausloeser": [
-   "KI",
-   "AI",
-   "ChatGPT"
-  ],
-  "erstmalsGesehen": "2026-12-08"
- },
- {
-  "id": "aim:262420SC",
-  "quelle": "aim",
-  "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
-  "teaser": "Starte deine eigene Weltraummission und lerne, wie Programmieren geht! In unserem Kurs „Visuelle Programmierung mit Scratch – Reise zum Planeten Mars“ lernen Kinder von 8 bis 11 Jahren die Grundlagen des Programmierens. Mit Scratch, einer einfachen und intuitiven Programmiersprache, gestalten sie…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scratch-Reise-zum-Planeten-Mars-811-Jahre/262420SC",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder"
-  ],
-  "alterMin": 8,
-  "alterMax": 11,
-  "termine": [
-   {
-    "start": "2026-12-08T16:30:00+01:00",
-    "ende": "2026-12-08T18:10:00+01:00"
-   },
-   {
-    "start": "2026-12-15T16:30:00+01:00",
-    "ende": "2026-12-15T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-12T16:30:00+01:00",
-    "ende": "2027-01-12T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-19T16:30:00+01:00",
-    "ende": "2027-01-19T18:10:00+01:00"
-   },
-   {
-    "start": "2027-01-26T16:30:00+01:00",
-    "ende": "2027-01-26T18:10:00+01:00"
-   },
-   {
-    "start": "2027-02-02T16:30:00+01:00",
-    "ende": "2027-02-02T18:10:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Scratch"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
-  "id": "ipai:ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand",
-  "quelle": "ipai",
-  "titel": "KI SALON IMPULS: Dr. Sebastian Hallensleben – Regulieren wir uns an die Wand?",
-  "teaser": ": Einlass & Ankommen: Ab 18:00 Uhr im Raum Grace Hopper Keynote: Dr. Sebastian Hallensleben gibt Einblicke in die Standardisierung der EU-KI-Verordnung, Qualitätsmetriken und den Mut zur sachlichen KI-Bewertung Fragen & Austausch: Raum für eure Fragen und eine offene Diskussion mit dem Speaker, um…",
-  "url": "https://ipai-foundation.ai/event/ki-salon-impuls-prof-dr-sebastian-hallensleben-regulieren-wir-uns-an-die-wand/",
-  "themen": [
-   "ki"
-  ],
-  "art": "vortrag",
-  "zielgruppen": [
-   "erwachsene"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-08T18:30:00+01:00",
-    "ende": "2026-12-08T20:30:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "IPAI",
-   "adresse": "Besucherzentrum IPAI, Im Zukunftspark 11/13, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1558958,
-   "lon": 9.207604
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "KI",
-   "AI"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "ipai:ipai-living-room-weihnachtsmarkt",
   "quelle": "ipai",
   "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
@@ -522,6 +385,62 @@
   "ausloeser": [
    "Programmier",
    "Mikrocontroller"
+  ],
+  "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "aim:262420SC",
+  "quelle": "aim",
+  "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
+  "teaser": "Starte deine eigene Weltraummission und lerne, wie Programmieren geht! In unserem Kurs „Visuelle Programmierung mit Scratch – Reise zum Planeten Mars“ lernen Kinder von 8 bis 11 Jahren die Grundlagen des Programmierens. Mit Scratch, einer einfachen und intuitiven Programmiersprache, gestalten sie…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scratch-Reise-zum-Planeten-Mars-811-Jahre/262420SC",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder"
+  ],
+  "alterMin": 8,
+  "alterMax": 11,
+  "termine": [
+   {
+    "start": "2026-12-15T16:30:00+01:00",
+    "ende": "2026-12-15T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-12T16:30:00+01:00",
+    "ende": "2027-01-12T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-19T16:30:00+01:00",
+    "ende": "2027-01-19T18:10:00+01:00"
+   },
+   {
+    "start": "2027-01-26T16:30:00+01:00",
+    "ende": "2027-01-26T18:10:00+01:00"
+   },
+   {
+    "start": "2027-02-02T16:30:00+01:00",
+    "ende": "2027-02-02T18:10:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Bildungscampus",
+   "adresse": "Bildungscampus 7, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1480204,
+   "lon": 9.2149954
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "ausgebucht",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Scratch"
   ],
   "erstmalsGesehen": "2026-11-15"
  },
@@ -1339,7 +1258,7 @@
    "euro": 60,
    "text": "60 €"
   },
-  "status": "wenige",
+  "status": "ausgebucht",
   "sicherheit": 0.9,
   "ausloeser": [
    "Programmier",
@@ -1688,7 +1607,7 @@
    "euro": 0,
    "text": "kostenlos"
   },
-  "status": "wenige",
+  "status": "frei",
   "sicherheit": 0.9,
   "ausloeser": [
    "KI",
@@ -1982,8 +1901,8 @@
    "lon": 9.2089472
   },
   "kosten": {
-   "euro": 60,
-   "text": "60 €"
+   "euro": 30,
+   "text": "30 €"
   },
   "status": "frei",
   "sicherheit": 0.5,
@@ -2742,8 +2661,8 @@
    "lon": 9.2089472
   },
   "kosten": {
-   "euro": 60,
-   "text": "60 €"
+   "euro": 30,
+   "text": "30 €"
   },
   "status": "frei",
   "sicherheit": 0.9,
@@ -2797,6 +2716,10 @@
    {
     "start": "2028-05-23T17:00:00+02:00",
     "ende": "2028-05-23T20:30:00+02:00"
+   },
+   {
+    "start": "2028-11-13T08:30:00+01:00",
+    "ende": "2028-11-13T16:00:00+01:00"
    }
   ],
   "ort": {
@@ -2816,6 +2739,77 @@
    "KI"
   ],
   "erstmalsGesehen": "2026-11-20"
+ },
+ {
+  "id": "aim:271410LQR",
+  "quelle": "aim",
+  "titel": "Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe für Lehrkräfte",
+  "teaser": "Lehrkräfte stehen vor der Herausforderung, Unterricht individuell zu gestalten, unterschiedlichen Lernvoraussetzungen gerecht zu werden und den digitalen Wandel mitzugestalten – bei Zeitmangel, wachsenden Verwaltungsaufgaben und steigenden pädagogischen sowie gesellschaftlichen Anforderungen…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalter/271410LQR",
+  "themen": [
+   "ki"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "fachkraefte"
+  ],
+  "termine": [
+   {
+    "start": "2027-04-24T08:30:00+02:00",
+    "ende": "2027-04-24T16:00:00+02:00"
+   },
+   {
+    "start": "2027-06-02T17:00:00+02:00",
+    "ende": "2027-06-02T20:15:00+02:00"
+   },
+   {
+    "start": "2027-09-22T17:00:00+02:00",
+    "ende": "2027-09-22T20:15:00+02:00"
+   },
+   {
+    "start": "2027-10-27T17:00:00+02:00",
+    "ende": "2027-10-27T20:15:00+02:00"
+   },
+   {
+    "start": "2027-11-24T17:00:00+01:00",
+    "ende": "2027-11-24T20:15:00+01:00"
+   },
+   {
+    "start": "2028-01-19T18:00:00+01:00",
+    "ende": "2028-01-19T20:15:00+01:00"
+   },
+   {
+    "start": "2028-02-19T08:30:00+01:00",
+    "ende": "2028-02-19T16:00:00+01:00"
+   },
+   {
+    "start": "2028-03-11T08:30:00+01:00",
+    "ende": "2028-03-11T16:00:00+01:00"
+   },
+   {
+    "start": "2028-10-18T17:00:00+02:00",
+    "ende": "2028-10-18T20:15:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Blended Learning",
+   "adresse": "Bildungscampus 7, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1480204,
+   "lon": 9.2149954
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-09"
  },
  {
   "id": "aim:271992BBMM",
@@ -3158,8 +3152,8 @@
    "lon": 9.2089472
   },
   "kosten": {
-   "euro": 60,
-   "text": "60 €"
+   "euro": 30,
+   "text": "30 €"
   },
   "status": "frei",
   "sicherheit": 0.5,
