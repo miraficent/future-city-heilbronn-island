@@ -1,16 +1,14 @@
 {
-  "erstellt": "2026-12-09T15:54:40.417Z",
+  "erstellt": "2026-12-10T17:41:04.185Z",
   "lesemodus": "live",
   "quellen": [
     {
       "quelle": "aim",
       "name": "aim – Akademie für Innovative Bildung und Management",
       "ok": true,
-      "anzahlRoh": 92,
+      "anzahlRoh": 91,
       "anzahlAufgenommen": 42,
-      "neu": [
-        "aim:271410LQR"
-      ],
+      "neu": [],
       "unsicher": [
         "aim:271931",
         "aim:271410PM",
@@ -20,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 199117
+      "dauerMs": 203046
     },
     {
       "quelle": "experimenta",
@@ -32,13 +30,13 @@
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1196
+      "dauerMs": 1453
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 488,
+      "anzahlRoh": 484,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -49,18 +47,18 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 10607
+      "dauerMs": 9823
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
       "ok": true,
       "anzahlRoh": 50,
-      "anzahlAufgenommen": 8,
+      "anzahlAufgenommen": 6,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 62611
+      "dauerMs": 73901
     }
   ],
-  "gesamt": 66
+  "gesamt": 64
 }
