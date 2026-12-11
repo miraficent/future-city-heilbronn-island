@@ -1,84 +1,5 @@
 [
  {
-  "id": "ipai:ipai-living-room-weihnachtsmarkt-4",
-  "quelle": "ipai",
-  "titel": "IPAI LIVING ROOM WEIHNACHTSMARKT",
-  "teaser": "Dieser Workshop ist der perfekte Einstieg für alle, die ChatGPT ohne Vorwissen entdecken, sicher einrichten und direkt praktisch ausprobieren wollen. ChatGPT ist schon vier Jahre alt. Aber was kann ChatGPT eigentlich alles? Welche Funktionen gibt es, wie richte ich es sinnvoll ein? Und wie…",
-  "url": "https://ipai-foundation.ai/event/ipai-living-room-weihnachtsmarkt-4/",
-  "themen": [
-   "ki"
-  ],
-  "art": "veranstaltung",
-  "zielgruppen": [
-   "erwachsene"
-  ],
-  "termine": [
-   {
-    "start": "2026-12-11T11:30:00+01:00",
-    "ende": "2026-12-11T17:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "IPAI",
-   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1558958,
-   "lon": 9.207604
-  },
-  "kosten": {
-   "euro": null,
-   "text": "siehe Anbieter"
-  },
-  "status": "unbekannt",
-  "sicherheit": 0.7,
-  "ausloeser": [
-   "KI",
-   "AI",
-   "ChatGPT"
-  ],
-  "erstmalsGesehen": "2026-12-08"
- },
- {
-  "id": "aim:262420PCB",
-  "quelle": "aim",
-  "titel": "Kleine Computer, große Wirkung – Einführung in die Programmierung mit Mikrocontrollern (12–15 Jahre)",
-  "teaser": "Wie bringt man ein kleines Licht zum Blinken? Wie merkt ein Computer, dass du einen Knopf gedrückt hast? Und wie kann ein kleines Messgerät dabei helfen, unser Wasser zu untersuchen? In diesem Kurs probierst du genau das aus. Dazu arbeitest du mit einem kleinen Computer, einem Mikrocontroller…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/Einfuehrung-in-die-Programmierung-mit-Mikrocontrollern-1215-Jahre/262420PCB",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "teens"
-  ],
-  "alterMin": 12,
-  "alterMax": 15,
-  "termine": [
-   {
-    "start": "2026-12-11T16:30:00+01:00",
-    "ende": "2026-12-11T18:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Bildungscampus",
-   "adresse": "Bildungscampus 7, 74076 Heilbronn",
-   "online": false,
-   "lat": 49.1480204,
-   "lon": 9.2149954
-  },
-  "kosten": {
-   "euro": 0,
-   "text": "kostenlos"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.9,
-  "ausloeser": [
-   "Programmier",
-   "Mikrocontroller"
-  ],
-  "erstmalsGesehen": "2026-11-15"
- },
- {
   "id": "aim:262420SC",
   "quelle": "aim",
   "titel": "Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8–11 Jahre)",
@@ -185,6 +106,66 @@
    "Python"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:261H116102",
+  "quelle": "hdf",
+  "titel": "Maxi-MINTies - Entdeckungsreise durch die Welt der Technik",
+  "teaser": "Kindertreff für Kinder von 3 bis 5 Jahren ohne Begleitperson In diesem Angebot erleben Kinder Technik als etwas Greifbares und Alltagsnahes. Sie bauen, tüfteln, reparieren und experimentieren mit verschiedenen Materialien und einfachen Werkzeugen. Dabei entwickeln sie ein erstes Verständnis für…",
+  "url": "https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der-technik-261H116102/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern"
+  ],
+  "alterMin": 3,
+  "alterMax": 5,
+  "termine": [
+   {
+    "start": "2026-12-18T14:45:00+01:00",
+    "ende": "2026-12-18T16:00:00+01:00"
+   },
+   {
+    "start": "2027-01-15T14:45:00+01:00",
+    "ende": "2027-01-15T16:00:00+01:00"
+   },
+   {
+    "start": "2027-01-22T14:45:00+01:00",
+    "ende": "2027-01-22T16:00:00+01:00"
+   },
+   {
+    "start": "2027-01-29T14:45:00+01:00",
+    "ende": "2027-01-29T16:00:00+01:00"
+   },
+   {
+    "start": "2027-02-05T14:45:00+01:00",
+    "ende": "2027-02-05T16:00:00+01:00"
+   },
+   {
+    "start": "2027-02-12T14:45:00+01:00",
+    "ende": "2027-02-12T16:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 60,
+   "text": "60 €"
+  },
+  "status": "ausgebucht",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Informatik"
+  ],
+  "erstmalsGesehen": "2026-12-11"
  },
  {
   "id": "experimenta:meine-freundin-roxy",
