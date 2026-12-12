@@ -108,66 +108,6 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
-  "id": "hdf:261H116102",
-  "quelle": "hdf",
-  "titel": "Maxi-MINTies - Entdeckungsreise durch die Welt der Technik",
-  "teaser": "Kindertreff für Kinder von 3 bis 5 Jahren ohne Begleitperson In diesem Angebot erleben Kinder Technik als etwas Greifbares und Alltagsnahes. Sie bauen, tüfteln, reparieren und experimentieren mit verschiedenen Materialien und einfachen Werkzeugen. Dabei entwickeln sie ein erstes Verständnis für…",
-  "url": "https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der-technik-261H116102/",
-  "themen": [
-   "coding"
-  ],
-  "art": "kurs",
-  "zielgruppen": [
-   "kinder",
-   "eltern"
-  ],
-  "alterMin": 3,
-  "alterMax": 5,
-  "termine": [
-   {
-    "start": "2026-12-18T14:45:00+01:00",
-    "ende": "2026-12-18T16:00:00+01:00"
-   },
-   {
-    "start": "2027-01-15T14:45:00+01:00",
-    "ende": "2027-01-15T16:00:00+01:00"
-   },
-   {
-    "start": "2027-01-22T14:45:00+01:00",
-    "ende": "2027-01-22T16:00:00+01:00"
-   },
-   {
-    "start": "2027-01-29T14:45:00+01:00",
-    "ende": "2027-01-29T16:00:00+01:00"
-   },
-   {
-    "start": "2027-02-05T14:45:00+01:00",
-    "ende": "2027-02-05T16:00:00+01:00"
-   },
-   {
-    "start": "2027-02-12T14:45:00+01:00",
-    "ende": "2027-02-12T16:00:00+01:00"
-   }
-  ],
-  "ort": {
-   "name": "Heilbronn",
-   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
-   "online": false,
-   "lat": 49.1453958,
-   "lon": 9.2089472
-  },
-  "kosten": {
-   "euro": 60,
-   "text": "60 €"
-  },
-  "status": "ausgebucht",
-  "sicherheit": 0.5,
-  "ausloeser": [
-   "Informatik"
-  ],
-  "erstmalsGesehen": "2026-12-11"
- },
- {
   "id": "experimenta:meine-freundin-roxy",
   "quelle": "experimenta",
   "titel": "Meine Freundin Roxy",
