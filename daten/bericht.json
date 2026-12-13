@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-12T17:42:59.452Z",
+  "erstellt": "2026-12-13T16:59:20.542Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,25 +18,25 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 190549
+      "dauerMs": 220514
     },
     {
       "quelle": "experimenta",
       "name": "experimenta – Das Science Center",
       "ok": true,
-      "anzahlRoh": 38,
+      "anzahlRoh": 37,
       "anzahlAufgenommen": 2,
       "neu": [],
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1314
+      "dauerMs": 1580
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 475,
+      "anzahlRoh": 472,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -47,7 +47,7 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 10578
+      "dauerMs": 12441
     },
     {
       "quelle": "ipai",
@@ -57,7 +57,7 @@
       "anzahlAufgenommen": 5,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 69697
+      "dauerMs": 58544
     }
   ],
   "gesamt": 62
