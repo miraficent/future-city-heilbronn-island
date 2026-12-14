@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-13T16:59:20.542Z",
+  "erstellt": "2026-12-14T18:27:59.369Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 220514
+      "dauerMs": 192065
     },
     {
       "quelle": "experimenta",
@@ -30,13 +30,13 @@
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 1580
+      "dauerMs": 999
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 472,
+      "anzahlRoh": 470,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -47,18 +47,21 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 12441
+      "dauerMs": 11038
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
       "ok": true,
-      "anzahlRoh": 51,
-      "anzahlAufgenommen": 5,
-      "neu": [],
+      "anzahlRoh": 53,
+      "anzahlAufgenommen": 7,
+      "neu": [
+        "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2",
+        "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2"
+      ],
       "unsicher": [],
-      "dauerMs": 58544
+      "dauerMs": 52419
     }
   ],
-  "gesamt": 62
+  "gesamt": 64
 }

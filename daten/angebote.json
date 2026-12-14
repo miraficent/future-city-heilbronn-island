@@ -1061,6 +1061,52 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter (1)",
+  "teaser": "Wann: 10.02.2027, 13:00 Uhr – 16:30 Uhr (Hinweis: Dieser Workshop findet zweimal statt – beide Termine sind inhaltlich identisch) Wo: IPAI Spaces (Innovation Park Artificial Intelligence) Heilbronn, Alan Turing Raum Workshopleitung: Anika Danner & Karin Schlör Sprache: Deutsch Teilnehmerzahl…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2/",
+  "themen": [
+   "ki",
+   "coding"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "teens"
+  ],
+  "alterMin": 14,
+  "termine": [
+   {
+    "start": "2027-02-10T13:00:00+01:00",
+    "ende": "2027-02-10T16:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "künstliche Intelligenz",
+   "Prompt",
+   "Programmier",
+   "Coding",
+   "Roboter",
+   "Robotik"
+  ],
+  "erstmalsGesehen": "2026-12-14"
+ },
+ {
   "id": "hdf:261H305008",
   "quelle": "hdf",
   "titel": "KinderFerienBox: Wie funktionieren Roboter und wie werden sie programmiert?",
@@ -1112,6 +1158,52 @@
    "Roboter"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter (2)",
+  "teaser": "Wann: 11.02.2027, 9:30 – 13:00 Uhr (Hinweis: Dieser Workshop findet zweimal statt – beide Termine sind inhaltlich identisch) Wo: IPAI Spaces (Innovation Park Artificial Intelligence) Heilbronn, Alan Turing Raum Workshopleitung: Anika Danner & Karin Schlör Sprache: Deutsch Teilnehmerzahl: begrenzt…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2/",
+  "themen": [
+   "ki",
+   "coding"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "teens"
+  ],
+  "alterMin": 14,
+  "termine": [
+   {
+    "start": "2027-02-11T09:30:00+01:00",
+    "ende": "2027-02-11T13:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "AI",
+   "künstliche Intelligenz",
+   "Prompt",
+   "Programmier",
+   "Coding",
+   "Roboter",
+   "Robotik"
+  ],
+  "erstmalsGesehen": "2026-12-14"
  },
  {
   "id": "hdf:261H305006",
@@ -1647,9 +1739,9 @@
  {
   "id": "aim:271410KK",
   "quelle": "aim",
-  "titel": "KI kreativ – eigene Musik- und Klangdesigns für Schule und Unterricht entwickeln",
-  "teaser": "Musikalisch, performativ und konzeptionell – vom ersten Impuls zur gestalteten Umsetzung – für Unterricht, AGs und kreative Projekte In diesem Kurs entdecken Lehrkräfte die kreativen Möglichkeiten von Musik-KI und entwickeln daraus eigene Songs, Klangideen und musikalische Formate für Schule und…",
-  "url": "https://www.aim-akademie.org/kurse/kurs/KI-kreativ-eigene-Musik--und-Klangdesigns-fuer-Schule-und-Unterricht-entwickeln/271410KK",
+  "titel": "KI kreativ – mit Klang neue Zugänge im Unterricht schaffen",
+  "teaser": "Performativ, konzeptionell – und musikalisch? Einfache Klangdesigns für Schule, Unterricht, AGs oder kreative Projekte entwickeln Kennen Sie das? Eine 10. Klasse, Barocklyrik, und nichts kommt an. Oder die textgebundene Erörterung, bei der gefühlt die ganze Klasse von Anfang an aussteigt. Oder…",
+  "url": "https://www.aim-akademie.org/kurse/kurs/KI-kreativ-mit-Klang-neue-Zugaenge-im-Unterricht-schaffen/271410KK",
   "themen": [
    "ki"
   ],
@@ -1689,8 +1781,7 @@
   "status": "frei",
   "sicherheit": 0.9,
   "ausloeser": [
-   "KI",
-   "Prompt"
+   "KI"
   ],
   "erstmalsGesehen": "2026-11-15"
  },
@@ -2502,7 +2593,7 @@
   ],
   "ort": {
    "name": "Heilbronn",
-   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 5",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
    "online": false,
    "lat": 49.1453958,
    "lon": 9.2089472
@@ -2993,7 +3084,7 @@
   ],
   "ort": {
    "name": "Heilbronn",
-   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 5",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
    "online": false,
    "lat": 49.1453958,
    "lon": 9.2089472
