@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-14T18:27:59.369Z",
+  "erstellt": "2026-12-15T22:36:35.706Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,25 +18,25 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 192065
+      "dauerMs": 212134
     },
     {
       "quelle": "experimenta",
       "name": "experimenta – Das Science Center",
       "ok": true,
-      "anzahlRoh": 37,
+      "anzahlRoh": 38,
       "anzahlAufgenommen": 2,
       "neu": [],
       "unsicher": [
         "experimenta:meine-freundin-roxy"
       ],
-      "dauerMs": 999
+      "dauerMs": 1373
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 470,
+      "anzahlRoh": 465,
       "anzahlAufgenommen": 14,
       "neu": [],
       "unsicher": [
@@ -47,7 +47,7 @@
         "hdf:272H116103",
         "hdf:271H507002"
       ],
-      "dauerMs": 11038
+      "dauerMs": 10203
     },
     {
       "quelle": "ipai",
@@ -55,12 +55,9 @@
       "ok": true,
       "anzahlRoh": 53,
       "anzahlAufgenommen": 7,
-      "neu": [
-        "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2",
-        "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2"
-      ],
+      "neu": [],
       "unsicher": [],
-      "dauerMs": 52419
+      "dauerMs": 54449
     }
   ],
   "gesamt": 64
