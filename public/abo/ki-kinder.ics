@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:hdf-272H207001-20270220T090000Z@cosmos-entdecker
-DTSTAMP:20261215T224114Z
+DTSTAMP:20261216T140207Z
 DTSTART:20270220T090000Z
 DTEND:20270220T110000Z
 SUMMARY:Data Literacy for Kids: Trends und Anteile
@@ -24,7 +24,7 @@ URL:https://hdf-hn.de/kurs/data-literacy-for-kids-trends-und-anteile-272H20
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207001-20270221T090000Z@cosmos-entdecker
-DTSTAMP:20261215T224114Z
+DTSTAMP:20261216T140207Z
 DTSTART:20270221T090000Z
 DTEND:20270221T110000Z
 SUMMARY:Data Literacy for Kids: Trends und Anteile
@@ -37,5 +37,106 @@ DESCRIPTION:Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson W
 LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 4
 URL:https://hdf-hn.de/kurs/data-literacy-for-kids-trends-und-anteile-272H20
  7001/
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H207002-20270306T090000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270306T090000Z
+DTEND:20270306T103000Z
+SUMMARY:KI erlaubt! - Aber wie?
+DESCRIPTION:Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson W
+ as steckt eigentlich hinter Künstlicher Intelligenz und was können Kinde
+ r damit schon entdecken? In diesem Workshop gehen Eltern und Kinder gemein
+ sam auf Entdeckungsreise in die Welt der KI. An verschiedenen kindgerechte
+ n Beispielen…\n\nKosten: 5 €\nInfos und Anmeldung: https://hdf-hn.de/k
+ urs/ki-erlaubt-aber-wie-272H207002/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 3
+URL:https://hdf-hn.de/kurs/ki-erlaubt-aber-wie-272H207002/
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H207008-20270411T080000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270411T080000Z
+DTEND:20270411T100000Z
+SUMMARY:Data Literacy for Kids: KI clever nutzen
+DESCRIPTION:Ein Workshop für Kinder von 10 bis 12 Jahren ohne Begleitperso
+ n Was kann künstliche Intelligenz wirklich? Wie entstehen ihre Antworten?
+  Und warum klingt manchmal sogar eine falsche Antwort überzeugend? Gemein
+ sam mit Daphne\, dem datenzeichnenden Drachen\, tauchen wir in die spannen
+ de Welt der KI…\n\nKosten: 20 €\nInfos und Anmeldung: https://hdf-hn.d
+ e/kurs/data-literacy-for-kids-ki-clever-nutzen-272H207008/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 7
+URL:https://hdf-hn.de/kurs/data-literacy-for-kids-ki-clever-nutzen-272H2070
+ 08/
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H207018-20270417T073000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270417T073000Z
+DTEND:20270417T100000Z
+SUMMARY:Kids\, Klicks & Wohlbefinden - Wie Social Media und KI Ernährung\,
+  Körper und Psyche beeinflussen
+DESCRIPTION:Ein Workshop für Kinder ab 8 Jahren mit Begleitperson Wie Hand
+ y\, Social Media und KI die Ernährung sowie die psychische und körperlic
+ he Gesundheit von Kindern und Jugendlichen beeinflussen\, erfahren Eltern 
+ mit ihren Kindern in diesem interaktiven Workshop zu Ernährungsbildung un
+ d Medienkompetenz…\n\nKosten: kostenlos\nInfos und Anmeldung: https://hd
+ f-hn.de/kurs/kids-klicks-wohlbefinden-wie-social-media-und-ki-ernaehrung-k
+ oerper-und-psyche-beeinflussen-272H207018/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 8
+URL:https://hdf-hn.de/kurs/kids-klicks-wohlbefinden-wie-social-media-und-ki
+ -ernaehrung-koerper-und-psyche-beeinflussen-272H207018/
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H307004-20270525T133000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270525T133000Z
+DTEND:20270525T163000Z
+SUMMARY:KInderFerienBox Forscherwerkstatt KI - die Welt der Technik und kü
+ nstlichen Intelligenz
+DESCRIPTION:Workshop für Kinder von 6 bis 10 Jahren ohne Begleitperson Kö
+ nnen Maschinen eigentlich denken? Woher weiß ein Computer\, was er tun so
+ ll? Und ist künstliche Intelligenz wirklich so schlau\, wie alle behaupte
+ n? In unserer KI-Forscherwerkstatt gehen wir diesen Fragen gemeinsam auf d
+ en Grund! Mit…\n\nKosten: 20 €\nInfos und Anmeldung: https://hdf-hn.de
+ /kurs/kinderferienbox-forscherwerkstatt-ki-die-welt-der-technik-und-kuenst
+ lichen-intelligenz-272H307004/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 7
+URL:https://hdf-hn.de/kurs/kinderferienbox-forscherwerkstatt-ki-die-welt-de
+ r-technik-und-kuenstlichen-intelligenz-272H307004/
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H207011-20270605T080000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270605T080000Z
+DTEND:20270605T100000Z
+SUMMARY:Data Literacy for Kids: Von Bausteinen zum Balkendiagramm
+DESCRIPTION:Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson W
+ illkommen in der Welt der Daten! Hier wird gesammelt\, gezählt und gezeic
+ hnet – mit bunten Bausteinen\, Lieblingsfarben und kleinen Spielen. Geme
+ insam mit ihren Begleitungen entdecken Kinder\, wie man Dinge sortiert\, S
+ trichlisten macht und…\n\nKosten: 15 €\nInfos und Anmeldung: https://h
+ df-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balkendiagramm-272
+ H207011/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 8
+URL:https://hdf-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balken
+ diagramm-272H207011/
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H207011-20270606T080000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270606T080000Z
+DTEND:20270606T100000Z
+SUMMARY:Data Literacy for Kids: Von Bausteinen zum Balkendiagramm
+DESCRIPTION:Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson W
+ illkommen in der Welt der Daten! Hier wird gesammelt\, gezählt und gezeic
+ hnet – mit bunten Bausteinen\, Lieblingsfarben und kleinen Spielen. Geme
+ insam mit ihren Begleitungen entdecken Kinder\, wie man Dinge sortiert\, S
+ trichlisten macht und…\n\nKosten: 15 €\nInfos und Anmeldung: https://h
+ df-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balkendiagramm-272
+ H207011/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 8
+URL:https://hdf-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balken
+ diagramm-272H207011/
 END:VEVENT
 END:VCALENDAR

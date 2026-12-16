@@ -1067,7 +1067,7 @@
  {
   "id": "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2",
   "quelle": "ipai",
-  "titel": "KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter (1)",
+  "titel": "KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter",
   "teaser": "Wann: 10.02.2027, 13:00 Uhr – 16:30 Uhr (Hinweis: Dieser Workshop findet zweimal statt – beide Termine sind inhaltlich identisch) Wo: IPAI Spaces (Innovation Park Artificial Intelligence) Heilbronn, Alan Turing Raum Workshopleitung: Anika Danner & Karin Schlör Sprache: Deutsch Teilnehmerzahl…",
   "url": "https://ipai-foundation.ai/event/ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2/",
   "themen": [
@@ -1166,7 +1166,7 @@
  {
   "id": "ipai:ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2",
   "quelle": "ipai",
-  "titel": "KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter (2)",
+  "titel": "KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter (Wiederholer)",
   "teaser": "Wann: 11.02.2027, 9:30 – 13:00 Uhr (Hinweis: Dieser Workshop findet zweimal statt – beide Termine sind inhaltlich identisch) Wo: IPAI Spaces (Innovation Park Artificial Intelligence) Heilbronn, Alan Turing Raum Workshopleitung: Anika Danner & Karin Schlör Sprache: Deutsch Teilnehmerzahl: begrenzt…",
   "url": "https://ipai-foundation.ai/event/ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2/",
   "themen": [
@@ -2144,6 +2144,60 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H207022",
+  "quelle": "hdf",
+  "titel": "Programmieren lernen in vier Modulen - Scratch",
+  "teaser": "Für Kinder von 8 bis 12 Jahren In diesem 4-teiligen Workshop erlernen und vertiefen die Kinder die visuelle Programmiersprache Scratch, speziell für Kinder konzipiert. Ganz ohne Vorkenntnisse können die Kinder durch das Zusammenfügen von Code-Blöcken eigene Programme erstellen. In Zweiergruppen…",
+  "url": "https://hdf-hn.de/kurs/programmieren-lernen-in-vier-modulen-scratch-272H207022/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 8,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-03-05T16:00:00+01:00",
+    "ende": "2027-03-05T18:00:00+01:00"
+   },
+   {
+    "start": "2027-03-12T16:00:00+01:00",
+    "ende": "2027-03-12T18:00:00+01:00"
+   },
+   {
+    "start": "2027-03-19T16:00:00+01:00",
+    "ende": "2027-03-19T18:00:00+01:00"
+   },
+   {
+    "start": "2027-04-09T16:00:00+02:00",
+    "ende": "2027-04-09T18:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 4",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 80,
+   "text": "80 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Scratch"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "aim:271430ZGBL",
   "quelle": "aim",
   "titel": "Zukunftswerkstatt: Game-based Learning im Unterricht umsetzen – Lernsettings mit Games gestalten",
@@ -2261,6 +2315,49 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H207002",
+  "quelle": "hdf",
+  "titel": "KI erlaubt! - Aber wie?",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson Was steckt eigentlich hinter Künstlicher Intelligenz und was können Kinder damit schon entdecken? In diesem Workshop gehen Eltern und Kinder gemeinsam auf Entdeckungsreise in die Welt der KI. An verschiedenen kindgerechten Beispielen…",
+  "url": "https://hdf-hn.de/kurs/ki-erlaubt-aber-wie-272H207002/",
+  "themen": [
+   "ki"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-03-06T10:00:00+01:00",
+    "ende": "2027-03-06T11:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 5,
+   "text": "5 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "aim:271470IN",
   "quelle": "aim",
   "titel": "Im Sog der Likes? Wie Influencer jugendliche Lebenswelten prägen",
@@ -2343,6 +2440,185 @@
    "ESP32"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:272H207003",
+  "quelle": "hdf",
+  "titel": "Abenteuerlich Programmieren lernen mit dem Elefanten",
+  "teaser": "Ein Workshop für Kinder (4 bis 7 Jahre) mit Begleitperson Programmieren ist eine neue Art der Lese- und Schreibkompetenz, die bereits in frühen Lebensphasen erlernt werden kann. Gemeinsam mit dem blauen unternehmungslustigen Elefanten und seinem übermütigen Freund, dem rosa Hasen, entdecken wir…",
+  "url": "https://hdf-hn.de/kurs/abenteuerlich-programmieren-lernen-mit-dem-elefanten-272H207003/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-03-20T09:30:00+01:00",
+    "ende": "2027-03-20T12:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 10,
+   "text": "10 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207017",
+  "quelle": "hdf",
+  "titel": "Bildschirm-Detektive: Gemeinsam die Tricks von Games und Social Media knacken",
+  "teaser": "Ein Workshop für Kinder von 6 bis 12 Jahren mit Begleitperson Kennt ihr das? Eigentlich wolltest du nur mal kurz schauen, und plötzlich ist eine Stunde vorbei. Das ist kein Zufall. Spiele, Apps und Videoplattformen sind so gebaut, dass sie uns festhalten. Sie belohnen uns mit kleinen…",
+  "url": "https://hdf-hn.de/kurs/bildschirm-detektive-gemeinsam-die-tricks-von-games-und-social-media-knacken-272H207017/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens",
+   "eltern",
+   "familien"
+  ],
+  "alterMin": 6,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-03-20T10:00:00+01:00",
+    "ende": "2027-03-20T12:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "experimenta:kinderferienbetreuung",
+  "quelle": "experimenta",
+  "titel": "Kinderferienbetreuung – ein Gemeinschaftsprojekt von Haus der Familie, AIM und Experimenta",
+  "teaser": "Erneut haben sich drei von der Dieter Schwarz Stiftung geförderte Institutionen zusammengeschlossen und ein abwechslungsreiches Ferienprogramm gestaltet. Haus der Familie, aim und experimenta haben ihre pädagogische Expertise gebündelt und ein spannendes Angebot für Kinder von 6 bis 12 Jahren…",
+  "url": "https://www.experimenta.science/besuchen/veranstaltungskalender/kinderferienbetreuung/",
+  "bild": "https://www.experimenta.science/wp-content/uploads/2026/12/161226_KommunikationKooperationsprojekt2027.jpg",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-03-30T00:00:00+02:00"
+   },
+   {
+    "start": "2027-11-02T00:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "experimenta",
+   "adresse": "Experimenta-Platz, 74072 Heilbronn",
+   "online": false,
+   "lat": 49.1395178,
+   "lon": 9.2161475
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H306050",
+  "quelle": "hdf",
+  "titel": "Mit Spaß in die Osterferien! Unsere Stadt von morgen - Green Capital 2.0",
+  "teaser": "Ganztägige Ferienbetreuung für Kinder von 6 - 12 Jahren Wie sieht die Stadt aus, in der wir morgen leben möchten? In dieser Ferienwoche werden die Kinder zu kreativen Zukunftsgestaltern und entdecken, wie bunt, lebenswert und nachhaltig unsere Welt sein kann. Zum Auftakt erwartet die Kinder auf…",
+  "url": "https://hdf-hn.de/kurs/mit-spass-in-die-osterferien-unsere-stadt-von-morgen-green-capital-20-272H306050/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-03-30T07:30:00+02:00",
+    "ende": "2027-03-30T17:00:00+02:00"
+   },
+   {
+    "start": "2027-03-31T07:30:00+02:00",
+    "ende": "2027-03-31T17:00:00+02:00"
+   },
+   {
+    "start": "2027-04-01T07:30:00+02:00",
+    "ende": "2027-04-01T17:00:00+02:00"
+   },
+   {
+    "start": "2027-04-02T07:30:00+02:00",
+    "ende": "2027-04-02T17:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Forum Bildungscampus, Bildungscampus 1",
+   "online": false,
+   "lat": 49.147007,
+   "lon": 9.216859
+  },
+  "kosten": {
+   "euro": 120,
+   "text": "120 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  },
  {
   "id": "aim:271993KIEK",
@@ -2500,6 +2776,281 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H306004",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Wie funktionieren Roboter und wie werden sie programmiert? Level 1",
+  "teaser": "Für Kinder von 6 bis 10 Jahren ohne Begleitperson In diesem spielerischen Kurs entdecken Kinder, wie Roboter „denken“, was sie brauchen um zu funktionieren und wie man ihnen Schritt für Schritt Aufgaben beibringt - ganz ohne Tablet oder Bildschirm. Die Kinder planen mit kindgerechten Robotern…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wie-werden-sie-programmiert-level-1-272H306004/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 10,
+  "termine": [
+   {
+    "start": "2027-03-30T10:00:00+02:00",
+    "ende": "2027-03-30T12:00:00+02:00"
+   },
+   {
+    "start": "2027-03-31T10:00:00+02:00",
+    "ende": "2027-03-31T12:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 50,
+   "text": "50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H306005",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Wie funktionieren Roboter und wie werden sie programmiert? Level 2",
+  "teaser": "Für Kinder von 6 bis 10 Jahren ohne Begleitperson In diesem Kurs tauchen Kinder noch tiefer in die Welt der Robotik und des Programmierens ein. Mit LEGO® Education bauen sie kleine Roboter und lernen anschließend, diese mithilfe von Symbolen auf dem Tablet zu programmieren. An Bodenstationen lösen…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wie-werden-sie-programmiert-level-2-272H306005/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 10,
+  "termine": [
+   {
+    "start": "2027-03-30T14:00:00+02:00",
+    "ende": "2027-03-30T16:00:00+02:00"
+   },
+   {
+    "start": "2027-03-31T14:00:00+02:00",
+    "ende": "2027-03-31T16:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 50,
+   "text": "50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter",
+   "Robotik",
+   "Algorithm"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H306006",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Forscherwerkstatt Roboter - stecken, entdecken, verstehen",
+  "teaser": "Für Kinder von 8 bis 12 Jahren ohne Begleitperson In diesem Kurs werden Kinder zu kleinen Ingenieurinnen und Ingenieuren. Sie bauen ihren eigenen varikabi-Roboter und lernen dabei grundlegende Prinzipien aus den Bereichen MINT kennen. Der leicht montierbare Roboterbausatz funktioniert ohne Löten…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-forscherwerkstatt-roboter-stecken-entdecken-verstehen-272H306006/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 8,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-04-01T11:00:00+02:00",
+    "ende": "2027-04-01T13:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 55,
+   "text": "55 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207004",
+  "quelle": "hdf",
+  "titel": "Zocken erlaubt! – Aber wie?",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson In diesem interaktiven Workshop erleben Eltern und Kinder die Welt digitaler Spiele gemeinsam: während die Kinder auf Tablets altersgerechte und medienpädagogisch ausgewählte Spiele ausprobieren, erhalten die Eltern parallel einen…",
+  "url": "https://hdf-hn.de/kurs/zocken-erlaubt-aber-wie-272H207004/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-04-03T10:00:00+02:00",
+    "ende": "2027-04-03T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 5,
+   "text": "5 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Gaming"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207005",
+  "quelle": "hdf",
+  "titel": "Mein Bilderbuch als Trickfilm",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson Was wäre, wenn die Figuren aus dem Lieblingsbilderbuch plötzlich lebendig werden? Wenn sie über die Seiten hüpfen und ihre eigenen Abenteuer erleben? Mit der App Stop Motion Studio verwandelt ihr gemeinsam eine Szene aus dem…",
+  "url": "https://hdf-hn.de/kurs/mein-bilderbuch-als-trickfilm-272H207005/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-04-05T14:30:00+02:00",
+    "ende": "2027-04-05T16:00:00+02:00"
+   },
+   {
+    "start": "2027-04-12T14:30:00+02:00",
+    "ende": "2027-04-12T16:00:00+02:00"
+   },
+   {
+    "start": "2027-04-26T14:30:00+02:00",
+    "ende": "2027-04-26T16:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 4",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 30,
+   "text": "30 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Gaming"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207006",
+  "quelle": "hdf",
+  "titel": "Trickfilmworkshop: Kleine Geschichten ganz groß",
+  "teaser": "Ein Workshop für Kinder von 6 bis 10 Jahren ohne Begleitperson Wie bewegt sich ein Spielzeug ganz von allein? Und wie entsteht aus vielen einzelnen Fotos ein Film? In diesem Trickfilmworkshop erwecken die Kinder Figuren, Gegenstände oder selbst gebastelte Wesen zum Leben. Gemeinsam entwickeln sie…",
+  "url": "https://hdf-hn.de/kurs/trickfilmworkshop-kleine-geschichten-ganz-gross-272H207006/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 6,
+  "alterMax": 10,
+  "termine": [
+   {
+    "start": "2027-04-05T16:30:00+02:00",
+    "ende": "2027-04-05T18:00:00+02:00"
+   },
+   {
+    "start": "2027-04-12T16:30:00+02:00",
+    "ende": "2027-04-12T18:00:00+02:00"
+   },
+   {
+    "start": "2027-04-26T16:30:00+02:00",
+    "ende": "2027-04-26T18:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 4",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 45,
+   "text": "45 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Gaming"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "aim:271420RK2",
   "quelle": "aim",
   "titel": "Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programmieren (7–10 Jahre)",
@@ -2548,6 +3099,221 @@
    "Algorithm"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:272H401002",
+  "quelle": "hdf",
+  "titel": "Meal-Prepping für die ganze Familie",
+  "teaser": "Workshop Essensplanung gesund, bunt und stressfrei Wenn alle abends nach einem langen Tag nach Hause kommen, hungrig sind und die erste Frage lautet: „Was gibt's heute?“ - genau hier kann Meal-Prep zum absoluten Gamechanger werden. Nicht im Sinne von ausgiebigem Kochen am Sonntag, sondern im…",
+  "url": "https://hdf-hn.de/kurs/meal-prepping-fuer-die-ganze-familie-272H401002/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "eltern",
+   "familien"
+  ],
+  "termine": [
+   {
+    "start": "2027-04-07T18:00:00+02:00",
+    "ende": "2027-04-07T20:30:00+02:00"
+   },
+   {
+    "start": "2027-04-07T18:00:00+02:00",
+    "ende": "2027-04-07T20:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 20,
+   "text": "20 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207007",
+  "quelle": "hdf",
+  "titel": "Roboter – Verstehen, Programmieren, Entdecken - Stufe 1",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson In diesem spielerischen Kurs entdecken Kinder gemeinsam mit ihrer Begleitperson, wie Roboter „denken“ und wie man ihnen Schritt für Schritt Aufgaben beibringt – ganz ohne Tablet oder Bildschirm. Als Team planen sie Wege, geben Befehle…",
+  "url": "https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-1-272H207007/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-04-10T10:15:00+02:00",
+    "ende": "2027-04-10T11:45:00+02:00"
+   },
+   {
+    "start": "2027-04-17T10:00:00+02:00",
+    "ende": "2027-04-17T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 15,
+   "text": "15 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207008",
+  "quelle": "hdf",
+  "titel": "Data Literacy for Kids: KI clever nutzen",
+  "teaser": "Ein Workshop für Kinder von 10 bis 12 Jahren ohne Begleitperson Was kann künstliche Intelligenz wirklich? Wie entstehen ihre Antworten? Und warum klingt manchmal sogar eine falsche Antwort überzeugend? Gemeinsam mit Daphne, dem datenzeichnenden Drachen, tauchen wir in die spannende Welt der KI…",
+  "url": "https://hdf-hn.de/kurs/data-literacy-for-kids-ki-clever-nutzen-272H207008/",
+  "themen": [
+   "ki"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens",
+   "eltern",
+   "familien"
+  ],
+  "alterMin": 10,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-04-11T10:00:00+02:00",
+    "ende": "2027-04-11T12:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 20,
+   "text": "20 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Data Literacy",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207019",
+  "quelle": "hdf",
+  "titel": "Design your Tech Family Life – Was ist Hype, was hilft wirklich? - LIVE ONLINE",
+  "teaser": "Ein interaktiver Vortrag für Eltern, Großeltern und andere Bezugspersonen Künstliche Intelligenz, digitale Spiele und neue Medien verändern den Familienalltag. Welche Fähigkeiten werden für Kinder wichtig, und wie können Erwachsene sie dabei begleiten? An einfachen Beispielen aus dem…",
+  "url": "https://hdf-hn.de/kurs/design-your-tech-family-life-was-ist-hype-was-hilft-wirklich-live-online-272H207019/",
+  "themen": [
+   "ki",
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "eltern",
+   "familien"
+  ],
+  "termine": [
+   {
+    "start": "2027-04-15T19:00:00+02:00",
+    "ende": "2027-04-15T20:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Haus der Familie",
+   "adresse": "online",
+   "online": true
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "frei",
+  "sicherheit": 0.7,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Prompt",
+   "Gaming"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207018",
+  "quelle": "hdf",
+  "titel": "Kids, Klicks & Wohlbefinden - Wie Social Media und KI Ernährung, Körper und Psyche beeinflussen",
+  "teaser": "Ein Workshop für Kinder ab 8 Jahren mit Begleitperson Wie Handy, Social Media und KI die Ernährung sowie die psychische und körperliche Gesundheit von Kindern und Jugendlichen beeinflussen, erfahren Eltern mit ihren Kindern in diesem interaktiven Workshop zu Ernährungsbildung und Medienkompetenz…",
+  "url": "https://hdf-hn.de/kurs/kids-klicks-wohlbefinden-wie-social-media-und-ki-ernaehrung-koerper-und-psyche-beeinflussen-272H207018/",
+  "themen": [
+   "ki"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens",
+   "eltern",
+   "familien"
+  ],
+  "alterMin": 8,
+  "termine": [
+   {
+    "start": "2027-04-17T09:30:00+02:00",
+    "ende": "2027-04-17T12:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  },
  {
   "id": "hdf:272H116102",
@@ -2833,6 +3599,108 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H207009",
+  "quelle": "hdf",
+  "titel": "Programmieren mit OctoStudio: Das Obstsalat-Fangspiel für kleine Küchenprofis",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson In diesem fröhlichen Mitmach-Workshop werden Kinder und ihre Begleitpersonen zu echten Programmierer*innen! Obst fällt vom Himmel, und wir müssen es auffangen, bevor es auf dem Boden landet. Gemeinsam programmieren wir mit der…",
+  "url": "https://hdf-hn.de/kurs/programmieren-mit-octostudio-das-obstsalat-fangspiel-fuer-kleine-kuechenprofis-272H207009/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-04-24T09:30:00+02:00",
+    "ende": "2027-04-24T12:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 10,
+   "text": "10 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H116301",
+  "quelle": "hdf",
+  "titel": "English Kids Club",
+  "teaser": "children aged 3-5 years Our English Club is designed for children aged 3–5 who are growing up with English or speak English at home. Through stories, songs, games, movement, and hands-on activities, children can build confidence, expand their vocabulary, and enjoy using English in a fun and…",
+  "url": "https://hdf-hn.de/kurs/english-kids-club-272H116301/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern"
+  ],
+  "alterMin": 3,
+  "alterMax": 6,
+  "termine": [
+   {
+    "start": "2027-04-27T17:00:00+02:00",
+    "ende": "2027-04-27T17:30:00+02:00"
+   },
+   {
+    "start": "2027-05-04T17:00:00+02:00",
+    "ende": "2027-05-04T17:30:00+02:00"
+   },
+   {
+    "start": "2027-05-11T17:00:00+02:00",
+    "ende": "2027-05-11T17:30:00+02:00"
+   },
+   {
+    "start": "2027-05-25T17:00:00+02:00",
+    "ende": "2027-05-25T17:30:00+02:00"
+   },
+   {
+    "start": "2027-06-01T17:00:00+02:00",
+    "ende": "2027-06-01T17:30:00+02:00"
+   },
+   {
+    "start": "2027-06-08T17:00:00+02:00",
+    "ende": "2027-06-08T17:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 28.5,
+   "text": "28,50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "aim:271410FK",
   "quelle": "aim",
   "titel": "Feedback-Tools im Unterricht: gestern analog, heute digital – und morgen mit KI",
@@ -2868,6 +3736,55 @@
    "KI"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:272H207010",
+  "quelle": "hdf",
+  "titel": "Roboter – Verstehen, Programmieren, Entdecken - Stufe 2",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson In diesem Kurs tauchen Kinder gemeinsam mit ihren Begleitpersonen noch tiefer in die Welt der Robotik und des Programmierens ein. Mit LEGO® Education bauen sie kleine Roboter und lernen anschließend, diese mithilfe von Symbolen auf dem…",
+  "url": "https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-2-272H207010/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-05-08T10:00:00+02:00",
+    "ende": "2027-05-08T11:30:00+02:00"
+   },
+   {
+    "start": "2027-05-15T10:00:00+02:00",
+    "ende": "2027-05-15T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 15,
+   "text": "15 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter",
+   "Robotik",
+   "Algorithm"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  },
  {
   "id": "aim:271420SDD",
@@ -2960,6 +3877,96 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H307004",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Forscherwerkstatt KI - die Welt der Technik und künstlichen Intelligenz",
+  "teaser": "Workshop für Kinder von 6 bis 10 Jahren ohne Begleitperson Können Maschinen eigentlich denken? Woher weiß ein Computer, was er tun soll? Und ist künstliche Intelligenz wirklich so schlau, wie alle behaupten? In unserer KI-Forscherwerkstatt gehen wir diesen Fragen gemeinsam auf den Grund! Mit…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-forscherwerkstatt-ki-die-welt-der-technik-und-kuenstlichen-intelligenz-272H307004/",
+  "themen": [
+   "ki"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 10,
+  "termine": [
+   {
+    "start": "2027-05-25T15:30:00+02:00",
+    "ende": "2027-05-25T18:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 20,
+   "text": "20 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207011",
+  "quelle": "hdf",
+  "titel": "Data Literacy for Kids: Von Bausteinen zum Balkendiagramm",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson Willkommen in der Welt der Daten! Hier wird gesammelt, gezählt und gezeichnet – mit bunten Bausteinen, Lieblingsfarben und kleinen Spielen. Gemeinsam mit ihren Begleitungen entdecken Kinder, wie man Dinge sortiert, Strichlisten macht und…",
+  "url": "https://hdf-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balkendiagramm-272H207011/",
+  "themen": [
+   "ki"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-06-05T10:00:00+02:00",
+    "ende": "2027-06-05T12:00:00+02:00"
+   },
+   {
+    "start": "2027-06-06T10:00:00+02:00",
+    "ende": "2027-06-06T12:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 15,
+   "text": "15 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Data Literacy",
+   "Datenkompetenz"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "aim:271410KR",
   "quelle": "aim",
   "titel": "KI-Recht in der Schule – Künstliche Intelligenz verantwortungsvoll und rechtssicher im Unterricht einsetzen",
@@ -2998,6 +4005,48 @@
    "ChatGPT"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:272H207012",
+  "quelle": "hdf",
+  "titel": "Programmiere deine eigenen lustigen Spiele mit ScratchJunior",
+  "teaser": "Ein Workshop für Kinder von 6 bis 8 Jahre ohne Begleitperson Willkommen in der Welt der witzigen Spiele! Hier wird programmiert, gelacht und ausprobiert – ganz ohne komplizierte Befehle - mit der App ScratchJunior. Wir erschaffen zusammen verschiedene interessante Projekte mit sprechenden Tieren…",
+  "url": "https://hdf-hn.de/kurs/programmiere-deine-eigenen-lustigen-spiele-mit-scratchjunior-272H207012/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 6,
+  "alterMax": 8,
+  "termine": [
+   {
+    "start": "2027-06-12T09:00:00+02:00",
+    "ende": "2027-06-12T12:45:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 30,
+   "text": "30 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Scratch"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  },
  {
   "id": "aim:262410KID",
@@ -3039,6 +4088,156 @@
    "KI"
   ],
   "erstmalsGesehen": "2026-11-17"
+ },
+ {
+  "id": "hdf:272H207013",
+  "quelle": "hdf",
+  "titel": "Eine zauberhafte Heimreise mit ScratchJunior programmieren",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson Programmieren ist eine neue Art der Lese- und Schreibkompetenz, die bereits in frühen Lebensphasen erlernt werden kann. In diesem fantasievollen Workshop tauchen wir zusammen in die Welt des Programmierens ein – ganz spielerisch und…",
+  "url": "https://hdf-hn.de/kurs/eine-zauberhafte-heimreise-mit-scratchjunior-programmieren-272H207013/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-06-19T09:30:00+02:00",
+    "ende": "2027-06-19T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 5",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 10,
+   "text": "10 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Scratch"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H116302",
+  "quelle": "hdf",
+  "titel": "English Kids Club",
+  "teaser": "children aged 3-5 years Our English Club is designed for children aged 3–5 who are growing up with English or speak English at home. Through stories, songs, games, movement, and hands-on activities, children can build confidence, expand their vocabulary, and enjoy using English in a fun and…",
+  "url": "https://hdf-hn.de/kurs/english-kids-club-272H116302/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern"
+  ],
+  "alterMin": 3,
+  "alterMax": 6,
+  "termine": [
+   {
+    "start": "2027-06-22T17:00:00+02:00",
+    "ende": "2027-06-22T17:30:00+02:00"
+   },
+   {
+    "start": "2027-06-29T17:00:00+02:00",
+    "ende": "2027-06-29T17:30:00+02:00"
+   },
+   {
+    "start": "2027-07-06T17:00:00+02:00",
+    "ende": "2027-07-06T17:30:00+02:00"
+   },
+   {
+    "start": "2027-07-13T17:00:00+02:00",
+    "ende": "2027-07-13T17:30:00+02:00"
+   },
+   {
+    "start": "2027-07-20T17:00:00+02:00",
+    "ende": "2027-07-20T17:30:00+02:00"
+   },
+   {
+    "start": "2027-07-27T17:00:00+02:00",
+    "ende": "2027-07-27T17:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 28.5,
+   "text": "28,50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207014",
+  "quelle": "hdf",
+  "titel": "Roboter – Verstehen, Programmieren, Entdecken - Stufe 1",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson In diesem spielerischen Kurs entdecken Kinder gemeinsam mit ihrer Begleitperson, wie Roboter „denken“ und wie man ihnen Schritt für Schritt Aufgaben beibringt – ganz ohne Tablet oder Bildschirm. Als Team planen sie Wege, geben Befehle…",
+  "url": "https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-1-272H207014/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-06-26T10:00:00+02:00",
+    "ende": "2027-06-26T11:30:00+02:00"
+   },
+   {
+    "start": "2027-07-03T10:00:00+02:00",
+    "ende": "2027-07-03T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 15,
+   "text": "15 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  },
  {
   "id": "hdf:272H116103",
@@ -3103,6 +4302,96 @@
    "Informatik"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "hdf:272H207015",
+  "quelle": "hdf",
+  "titel": "Spielerisch programmieren mit OctoStudio",
+  "teaser": "Ein Workshop für Kinder von 6 bis 8 Jahren ohne Begleitperson Du wolltest schon immer dein eigenes Spiel für ein Tablet entwickeln? Dann bist du hier genau richtig! Mit der kreativen App OctoStudio lernst du spielerisch die Welt des Programmierens kennen und verwandelst deine Ideen in interaktive…",
+  "url": "https://hdf-hn.de/kurs/spielerisch-programmieren-mit-octostudio-272H207015/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 6,
+  "alterMax": 8,
+  "termine": [
+   {
+    "start": "2027-07-10T09:00:00+02:00",
+    "ende": "2027-07-10T12:45:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 5",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 30,
+   "text": "30 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H207016",
+  "quelle": "hdf",
+  "titel": "Roboter – Verstehen, Programmieren, Entdecken - Stufe 2",
+  "teaser": "Ein Workshop für Kinder von 4 bis 7 Jahren mit Begleitperson In diesem Kurs tauchen Kinder gemeinsam mit ihren Begleitpersonen noch tiefer in die Welt der Robotik und des Programmierens ein. Mit LEGO® Education bauen sie kleine Roboter und lernen anschließend, diese mithilfe von Symbolen auf dem…",
+  "url": "https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-2-272H207016/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern",
+   "teens",
+   "familien"
+  ],
+  "alterMin": 4,
+  "alterMax": 7,
+  "termine": [
+   {
+    "start": "2027-07-17T10:00:00+02:00",
+    "ende": "2027-07-17T11:30:00+02:00"
+   },
+   {
+    "start": "2027-07-24T10:00:00+02:00",
+    "ende": "2027-07-24T11:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 15,
+   "text": "15 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter",
+   "Robotik",
+   "Algorithm"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  },
  {
   "id": "aim:272993XMC",
@@ -3206,6 +4495,47 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H308004",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Programmieren Lernen - Scratch",
+  "teaser": "Für Kinder von 8 bis 12 Jahren ohne Begleitperson In diesem Workshop erlernen die Kinder die visuelle Programmiersprache Scratch, speziell für Kinder konzipiert. Ganz ohne Vorkenntnisse können die Kinder durch das Zusammenfügen von Code-Blöcken eigene Programme erstellen. In Zweiergruppen…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-programmieren-lernen-scratch-272H308004/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 8,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-09-05T10:00:00+02:00",
+    "ende": "2027-09-05T13:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 30,
+   "text": "30 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Scratch"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "aim:272993RESC",
   "quelle": "aim",
   "titel": "Juniorakademie: Smart City Lab – Bauen, Coden, Zukunft gestalten mit LEGO & senseBox (Kl. 7-8)",
@@ -3255,6 +4585,408 @@
   "erstmalsGesehen": "2026-11-15"
  },
  {
+  "id": "hdf:272H308008",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Wie funktionieren Roboter und wie werden sie programmiert? Level 1",
+  "teaser": "Für Kinder von 6 bis 10 Jahren ohne Begleitperson In diesem spielerischen Kurs entdecken Kinder, wie Roboter „denken“, was sie brauchen um zu funktionieren und wie man ihnen Schritt für Schritt Aufgaben beibringt - ganz ohne Tablet oder Bildschirm. Wir starten kreativ und anschließend planen die…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wie-werden-sie-programmiert-level-1-272H308008/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 10,
+  "termine": [
+   {
+    "start": "2027-09-06T14:00:00+02:00",
+    "ende": "2027-09-06T16:00:00+02:00"
+   },
+   {
+    "start": "2027-09-07T14:00:00+02:00",
+    "ende": "2027-09-07T16:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 50,
+   "text": "50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H308009",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Wie funktionieren Roboter und wie werden sie programmiert? Level 2",
+  "teaser": "Für Kinder von 6 bis 10 Jahren ohne Begleitperson In diesem Kurs tauchen Kinder noch tiefer in die Welt der Robotik und des Programmierens ein. Mit LEGO® Education bauen sie kleine Roboter und lernen anschließend, diese mithilfe von Symbolen auf dem Tablet zu programmieren. An Bodenstationen lösen…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wie-werden-sie-programmiert-level-2-272H308009/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 6,
+  "alterMax": 10,
+  "termine": [
+   {
+    "start": "2027-09-09T14:00:00+02:00",
+    "ende": "2027-09-09T16:00:00+02:00"
+   },
+   {
+    "start": "2027-09-10T14:00:00+02:00",
+    "ende": "2027-09-10T16:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 7",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 50,
+   "text": "50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter",
+   "Robotik",
+   "Algorithm"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:272H308010",
+  "quelle": "hdf",
+  "titel": "KInderFerienBox Forscherwerkstatt Roboter - stecken, entdecken, verstehen",
+  "teaser": "Für Kinder von 8 bis 12 Jahren ohne Begleitperson In diesem Kurs werden Kinder zu kleinen Ingenieurinnen und Ingenieuren. Sie bauen ihren eigenen varikabi-Roboter und lernen dabei grundlegende Prinzipien aus den Bereichen MINT kennen. Der leicht montierbare Roboterbausatz funktioniert ohne Löten…",
+  "url": "https://hdf-hn.de/kurs/kinderferienbox-forscherwerkstatt-roboter-stecken-entdecken-verstehen-272H308010/",
+  "themen": [
+   "coding"
+  ],
+  "art": "ferienprogramm",
+  "zielgruppen": [
+   "kinder",
+   "teens"
+  ],
+  "alterMin": 8,
+  "alterMax": 12,
+  "termine": [
+   {
+    "start": "2027-09-10T11:00:00+02:00",
+    "ende": "2027-09-10T13:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 8",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 55,
+   "text": "55 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "Programmier",
+   "Roboter"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:271H116101",
+  "quelle": "hdf",
+  "titel": "Maxi-MINTies - Entdeckungsreise durch die Welt der Technik",
+  "teaser": "Kindertreff für Kinder von 3 bis 5 Jahren ohne Begleitperson In diesem Angebot erleben Kinder Technik als etwas Greifbares und Alltagsnahes. Sie bauen, tüfteln, reparieren und experimentieren mit verschiedenen Materialien und einfachen Werkzeugen. Dabei entwickeln sie ein erstes Verständnis für…",
+  "url": "https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der-technik-271H116101/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder"
+  ],
+  "alterMin": 3,
+  "alterMax": 5,
+  "termine": [
+   {
+    "start": "2027-09-10T14:30:00+02:00",
+    "ende": "2027-09-10T15:45:00+02:00"
+   },
+   {
+    "start": "2027-09-17T14:30:00+02:00",
+    "ende": "2027-09-17T15:45:00+02:00"
+   },
+   {
+    "start": "2027-09-24T14:30:00+02:00",
+    "ende": "2027-09-24T15:45:00+02:00"
+   },
+   {
+    "start": "2027-10-01T14:30:00+02:00",
+    "ende": "2027-10-01T15:45:00+02:00"
+   },
+   {
+    "start": "2027-10-15T14:30:00+02:00",
+    "ende": "2027-10-15T15:45:00+02:00"
+   },
+   {
+    "start": "2027-10-22T14:30:00+02:00",
+    "ende": "2027-10-22T15:45:00+02:00"
+   },
+   {
+    "start": "2027-10-29T14:30:00+02:00",
+    "ende": "2027-10-29T15:45:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 30,
+   "text": "30 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Informatik"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:271H116301",
+  "quelle": "hdf",
+  "titel": "English Kids Club",
+  "teaser": "children aged 3-5 years Our English Club is designed for children aged 3–5 who are growing up with English or speak English at home. Through stories, songs, games, movement, and hands-on activities, children can build confidence, expand their vocabulary, and enjoy using English in a fun and…",
+  "url": "https://hdf-hn.de/kurs/english-kids-club-271H116301/",
+  "themen": [
+   "gaming"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder",
+   "eltern"
+  ],
+  "alterMin": 3,
+  "alterMax": 6,
+  "termine": [
+   {
+    "start": "2027-09-14T17:00:00+02:00",
+    "ende": "2027-09-14T17:30:00+02:00"
+   },
+   {
+    "start": "2027-09-21T17:00:00+02:00",
+    "ende": "2027-09-21T17:30:00+02:00"
+   },
+   {
+    "start": "2027-09-28T17:00:00+02:00",
+    "ende": "2027-09-28T17:30:00+02:00"
+   },
+   {
+    "start": "2027-10-05T17:00:00+02:00",
+    "ende": "2027-10-05T17:30:00+02:00"
+   },
+   {
+    "start": "2027-10-12T17:00:00+02:00",
+    "ende": "2027-10-12T17:30:00+02:00"
+   },
+   {
+    "start": "2027-10-19T17:00:00+02:00",
+    "ende": "2027-10-19T17:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 2",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 28.5,
+   "text": "28,50 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Game"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:271H114101",
+  "quelle": "hdf",
+  "titel": "Mini-MINTies auf Entdeckungstour",
+  "teaser": "Spielkreis mit Schwerpunkt MINT für Kinder von 1 bis 1,5 Jahre In diesem Spielkreis können schon die Kleinsten entdecken, experimentieren und ausprobieren: Beim Klecksen, Matschen, Bauen erfahren und begreifen unsere Mini-MINTies spielerisch die Welt mit allen Sinnen. Ob beim Plantschen mit Wasser…",
+  "url": "https://hdf-hn.de/kurs/mini-minties-auf-entdeckungstour-271H114101/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "eltern"
+  ],
+  "termine": [
+   {
+    "start": "2027-10-04T09:00:00+02:00",
+    "ende": "2027-10-04T10:30:00+02:00"
+   },
+   {
+    "start": "2027-10-11T09:00:00+02:00",
+    "ende": "2027-10-11T10:30:00+02:00"
+   },
+   {
+    "start": "2027-10-18T09:00:00+02:00",
+    "ende": "2027-10-18T10:30:00+02:00"
+   },
+   {
+    "start": "2027-10-25T09:00:00+02:00",
+    "ende": "2027-10-25T10:30:00+02:00"
+   },
+   {
+    "start": "2027-11-08T09:00:00+01:00",
+    "ende": "2027-11-08T10:30:00+01:00"
+   },
+   {
+    "start": "2027-11-15T09:00:00+01:00",
+    "ende": "2027-11-15T10:30:00+01:00"
+   },
+   {
+    "start": "2027-11-22T09:00:00+01:00",
+    "ende": "2027-11-22T10:30:00+01:00"
+   },
+   {
+    "start": "2027-11-29T09:00:00+01:00",
+    "ende": "2027-11-29T10:30:00+01:00"
+   },
+   {
+    "start": "2027-12-06T09:00:00+01:00",
+    "ende": "2027-12-06T10:30:00+01:00"
+   },
+   {
+    "start": "2027-12-13T09:00:00+01:00",
+    "ende": "2027-12-13T10:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 1",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 105,
+   "text": "105 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Informatik"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "hdf:271H114201",
+  "quelle": "hdf",
+  "titel": "Mini-MINTies auf Entdeckungstour",
+  "teaser": "Spielkreis mit Schwerpunkt MINT für Kinder von 1,5 bis 3 Jahre In diesem Spielkreis können schon die Kleinsten entdecken, experimentieren und ausprobieren: Beim Klecksen, Matschen, Bauen erfahren und begreifen unsere Mini-MINTies spielerisch die Welt mit allen Sinnen. Ob beim Plantschen mit Wasser…",
+  "url": "https://hdf-hn.de/kurs/mini-minties-auf-entdeckungstour-271H114201/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "eltern"
+  ],
+  "termine": [
+   {
+    "start": "2027-10-04T11:00:00+02:00",
+    "ende": "2027-10-04T12:30:00+02:00"
+   },
+   {
+    "start": "2027-10-11T11:00:00+02:00",
+    "ende": "2027-10-11T12:30:00+02:00"
+   },
+   {
+    "start": "2027-10-18T11:00:00+02:00",
+    "ende": "2027-10-18T12:30:00+02:00"
+   },
+   {
+    "start": "2027-10-25T11:00:00+02:00",
+    "ende": "2027-10-25T12:30:00+02:00"
+   },
+   {
+    "start": "2027-11-08T11:00:00+01:00",
+    "ende": "2027-11-08T12:30:00+01:00"
+   },
+   {
+    "start": "2027-11-15T11:00:00+01:00",
+    "ende": "2027-11-15T12:30:00+01:00"
+   },
+   {
+    "start": "2027-11-22T11:00:00+01:00",
+    "ende": "2027-11-22T12:30:00+01:00"
+   },
+   {
+    "start": "2027-11-29T11:00:00+01:00",
+    "ende": "2027-11-29T12:30:00+01:00"
+   },
+   {
+    "start": "2027-12-06T11:00:00+01:00",
+    "ende": "2027-12-06T12:30:00+01:00"
+   },
+   {
+    "start": "2027-12-13T11:00:00+01:00",
+    "ende": "2027-12-13T12:30:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 1",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 105,
+   "text": "105 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Informatik"
+  ],
+  "erstmalsGesehen": "2026-12-16"
+ },
+ {
   "id": "hdf:271H507002",
   "quelle": "hdf",
   "titel": "START NOW. Impulse für den Beruf - LIVE ONLINE",
@@ -3288,5 +5020,68 @@
    "KI"
   ],
   "erstmalsGesehen": "2026-12-03"
+ },
+ {
+  "id": "hdf:271H116102",
+  "quelle": "hdf",
+  "titel": "Maxi-MINTies - Entdeckungsreise durch die Welt der Mathematik",
+  "teaser": "Kindertreff für Kinder von 3 bis 5 Jahren ohne Begleitperson In diesem Angebot gehen kleine Entdeckerinnen und Entdecker auf eine spannende Reise in die Welt der Mathematik. Zahlen, Formen, Muster und Mengen werden hier nicht abstrakt vermittelt, sondern mit allen Sinnen erlebt – durch Bewegung…",
+  "url": "https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der-mathematik-271H116102/",
+  "themen": [
+   "coding"
+  ],
+  "art": "kurs",
+  "zielgruppen": [
+   "kinder"
+  ],
+  "alterMin": 3,
+  "alterMax": 5,
+  "termine": [
+   {
+    "start": "2027-11-05T14:30:00+01:00",
+    "ende": "2027-11-05T15:45:00+01:00"
+   },
+   {
+    "start": "2027-11-12T14:30:00+01:00",
+    "ende": "2027-11-12T15:45:00+01:00"
+   },
+   {
+    "start": "2027-11-19T14:30:00+01:00",
+    "ende": "2027-11-19T15:45:00+01:00"
+   },
+   {
+    "start": "2027-11-26T14:30:00+01:00",
+    "ende": "2027-11-26T15:45:00+01:00"
+   },
+   {
+    "start": "2027-12-03T14:30:00+01:00",
+    "ende": "2027-12-03T15:45:00+01:00"
+   },
+   {
+    "start": "2027-12-10T14:30:00+01:00",
+    "ende": "2027-12-10T15:45:00+01:00"
+   },
+   {
+    "start": "2027-12-17T14:30:00+01:00",
+    "ende": "2027-12-17T15:45:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "Heilbronn",
+   "adresse": "Heilbronn, Haus der Familie, Erich-Mendelsohn-Str. 1C, Raum 3",
+   "online": false,
+   "lat": 49.1453958,
+   "lon": 9.2089472
+  },
+  "kosten": {
+   "euro": 25,
+   "text": "25 €"
+  },
+  "status": "frei",
+  "sicherheit": 0.5,
+  "ausloeser": [
+   "Informatik"
+  ],
+  "erstmalsGesehen": "2026-12-16"
  }
 ]

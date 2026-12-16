@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:aim-271430UN-20270203T143000Z@cosmos-entdecker
-DTSTAMP:20261215T224114Z
+DTSTAMP:20261216T140207Z
 DTSTART:20270203T143000Z
 DTEND:20270203T183000Z
 SUMMARY:Spieleentwicklung mit Unity für Einsteiger (10–14 Jahre)
@@ -25,7 +25,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Spieleentwicklung-mit-Unity-fue
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430CYC1-20270209T080000Z@cosmos-entdecker
-DTSTAMP:20261215T224114Z
+DTSTAMP:20261216T140207Z
 DTSTART:20270209T080000Z
 DTEND:20270209T140000Z
 SUMMARY:Craft Your City – Baue deine nachhaltige und smarte Traumstadt (1
@@ -43,7 +43,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Craft-Your-City-Baue-deine-nach
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430CYC1-20270210T080000Z@cosmos-entdecker
-DTSTAMP:20261215T224114Z
+DTSTAMP:20261216T140207Z
 DTSTART:20270210T080000Z
 DTEND:20270210T140000Z
 SUMMARY:Craft Your City – Baue deine nachhaltige und smarte Traumstadt (1
@@ -61,7 +61,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Craft-Your-City-Baue-deine-nach
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430CYC1-20270211T080000Z@cosmos-entdecker
-DTSTAMP:20261215T224114Z
+DTSTAMP:20261216T140207Z
 DTSTART:20270211T080000Z
 DTEND:20270211T140000Z
 SUMMARY:Craft Your City – Baue deine nachhaltige und smarte Traumstadt (1
@@ -76,5 +76,23 @@ DESCRIPTION:Kreatives\, nachhaltiges und gemeinsames Bauen in der Sandbox-W
 LOCATION:Bildungscampus 7\, 74076 Heilbronn
 URL:https://www.aim-akademie.org/kurse/kurs/Craft-Your-City-Baue-deine-nach
  haltige-und-smarte-Traumstadt-1014-Jahre/271430CYC1
+END:VEVENT
+BEGIN:VEVENT
+UID:hdf-272H207017-20270320T090000Z@cosmos-entdecker
+DTSTAMP:20261216T140207Z
+DTSTART:20270320T090000Z
+DTEND:20270320T113000Z
+SUMMARY:Bildschirm-Detektive: Gemeinsam die Tricks von Games und Social Med
+ ia knacken
+DESCRIPTION:Ein Workshop für Kinder von 6 bis 12 Jahren mit Begleitperson 
+ Kennt ihr das? Eigentlich wolltest du nur mal kurz schauen\, und plötzlic
+ h ist eine Stunde vorbei. Das ist kein Zufall. Spiele\, Apps und Videoplat
+ tformen sind so gebaut\, dass sie uns festhalten. Sie belohnen uns mit kle
+ inen…\n\nKosten: kostenlos\nInfos und Anmeldung: https://hdf-hn.de/kurs/
+ bildschirm-detektive-gemeinsam-die-tricks-von-games-und-social-media-knack
+ en-272H207017/
+LOCATION:Heilbronn\, Haus der Familie\, Erich-Mendelsohn-Str. 1C\, Raum 8
+URL:https://hdf-hn.de/kurs/bildschirm-detektive-gemeinsam-die-tricks-von-ga
+ mes-und-social-media-knacken-272H207017/
 END:VEVENT
 END:VCALENDAR
