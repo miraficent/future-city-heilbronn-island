@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-16T13:56:57.102Z",
+  "erstellt": "2026-12-17T09:13:56.204Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,67 +18,28 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 226167
+      "dauerMs": 202765
     },
     {
       "quelle": "experimenta",
       "name": "experimenta – Das Science Center",
       "ok": true,
-      "anzahlRoh": 38,
+      "anzahlRoh": 39,
       "anzahlAufgenommen": 3,
-      "neu": [
-        "experimenta:kinderferienbetreuung"
-      ],
+      "neu": [],
       "unsicher": [
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1489
+      "dauerMs": 985
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 968,
+      "anzahlRoh": 967,
       "anzahlAufgenommen": 50,
-      "neu": [
-        "hdf:272H207022",
-        "hdf:272H207002",
-        "hdf:272H207003",
-        "hdf:272H207017",
-        "hdf:272H306050",
-        "hdf:272H306004",
-        "hdf:272H306005",
-        "hdf:272H306006",
-        "hdf:272H207004",
-        "hdf:272H207005",
-        "hdf:272H207006",
-        "hdf:272H401002",
-        "hdf:272H207007",
-        "hdf:272H207008",
-        "hdf:272H207019",
-        "hdf:272H207018",
-        "hdf:272H207009",
-        "hdf:272H116301",
-        "hdf:272H207010",
-        "hdf:272H307004",
-        "hdf:272H207011",
-        "hdf:272H207012",
-        "hdf:272H207013",
-        "hdf:272H116302",
-        "hdf:272H207014",
-        "hdf:272H207015",
-        "hdf:272H207016",
-        "hdf:272H308004",
-        "hdf:272H308008",
-        "hdf:272H308009",
-        "hdf:272H308010",
-        "hdf:271H116101",
-        "hdf:271H116301",
-        "hdf:271H114101",
-        "hdf:271H114201",
-        "hdf:271H116102"
-      ],
+      "neu": [],
       "unsicher": [
         "hdf:261H116303",
         "hdf:272H116101",
@@ -99,7 +60,7 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 24752
+      "dauerMs": 17071
     },
     {
       "quelle": "ipai",
@@ -109,7 +70,7 @@
       "anzahlAufgenommen": 7,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 56123
+      "dauerMs": 32729
     }
   ],
   "gesamt": 101
