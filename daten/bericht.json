@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-18T09:07:33.717Z",
+  "erstellt": "2026-12-19T08:53:21.231Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 270694
+      "dauerMs": 220888
     },
     {
       "quelle": "experimenta",
@@ -31,17 +31,15 @@
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1630
+      "dauerMs": 1532
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 980,
+      "anzahlRoh": 981,
       "anzahlAufgenommen": 51,
-      "neu": [
-        "hdf:272H207023"
-      ],
+      "neu": [],
       "unsicher": [
         "hdf:261H116303",
         "hdf:272H116101",
@@ -62,7 +60,7 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 19395
+      "dauerMs": 20855
     },
     {
       "quelle": "ipai",
@@ -72,7 +70,7 @@
       "anzahlAufgenommen": 7,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 53730
+      "dauerMs": 45687
     }
   ],
   "gesamt": 102
