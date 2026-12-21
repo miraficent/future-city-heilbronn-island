@@ -54,5 +54,17 @@
   "Bildungscampus 1, Heilbronn": {
     "lat": 49.147007,
     "lon": 9.216859
+  },
+  "Wilhelm-Arnold-Platz 1, 74363 Güglingen": {
+    "lat": 49.0677233,
+    "lon": 9.0002389
+  },
+  "Rathausgasse 6-8, 74182 Obersulm": {
+    "lat": 49.1334966,
+    "lon": 9.3784175
+  },
+  "Hauptstraße 4, 74177 Bad Friedrichshall": {
+    "lat": 49.2249204,
+    "lon": 9.2177854
   }
 }

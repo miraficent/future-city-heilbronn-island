@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-20T08:58:59.834Z",
+  "erstellt": "2026-12-21T10:02:25.977Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 199141
+      "dauerMs": 214519
     },
     {
       "quelle": "experimenta",
@@ -31,13 +31,13 @@
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1231
+      "dauerMs": 1828
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 979,
+      "anzahlRoh": 983,
       "anzahlAufgenommen": 51,
       "neu": [],
       "unsicher": [
@@ -60,18 +60,22 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 17545
+      "dauerMs": 21146
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
       "ok": true,
-      "anzahlRoh": 53,
-      "anzahlAufgenommen": 7,
-      "neu": [],
+      "anzahlRoh": 57,
+      "anzahlAufgenommen": 10,
+      "neu": [
+        "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-2",
+        "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-3",
+        "ipai:ki-salon-workshop-vhs-ki-bei-der-planung-deiner-familienfeste"
+      ],
       "unsicher": [],
-      "dauerMs": 63557
+      "dauerMs": 73844
     }
   ],
-  "gesamt": 102
+  "gesamt": 105
 }

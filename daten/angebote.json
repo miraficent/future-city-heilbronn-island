@@ -17,10 +17,6 @@
   "alterMin": 6,
   "termine": [
    {
-    "start": "2026-12-20T11:30:00+01:00",
-    "ende": "2026-12-20T12:05:00+01:00"
-   },
-   {
     "start": "2026-12-21T13:00:00+01:00",
     "ende": "2026-12-21T13:35:00+01:00"
    },
@@ -3239,6 +3235,45 @@
   "erstmalsGesehen": "2026-12-16"
  },
  {
+  "id": "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-2",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP @ VHS: KI in der Reiseplanung",
+  "teaser": "Dieser Workshop ist euer Einstieg in die Welt der Künstlichen Intelligenz. Im Mittelpunkt steht das Fundament für alles Weitere: Wie spreche ich mit einer KI, damit sie mich wirklich versteht? Das sogenannte Prompten klingt nach Technik, ist im Kern aber vor allem eines: gute, klare Kommunikation…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-2/",
+  "themen": [
+   "ki"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-04-13T18:00:00+02:00",
+    "ende": "2027-04-13T20:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "VHS Unterland, Realschule, Raum 1.02, Wilhelm-Arnold-Platz 1, 74363 Güglingen",
+   "online": false,
+   "lat": 49.0677233,
+   "lon": 9.0002389
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-21"
+ },
+ {
   "id": "hdf:272H207019",
   "quelle": "hdf",
   "titel": "Design your Tech Family Life – Was ist Hype, was hilft wirklich? - LIVE ONLINE",
@@ -3791,6 +3826,45 @@
   "erstmalsGesehen": "2026-12-16"
  },
  {
+  "id": "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-3",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP @ VHS: KI als smarter Assistent in Küche und Alltag",
+  "teaser": "Dieser Workshop ist euer Einstieg in die Welt der Künstlichen Intelligenz. Im Mittelpunkt steht das Fundament für alles Weitere: Wie spreche ich mit einer KI, damit sie mich wirklich versteht? Das sogenannte Prompten klingt nach Technik, ist im Kern aber vor allem eines: gute, klare Kommunikation…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-3/",
+  "themen": [
+   "ki"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-05-11T18:30:00+02:00",
+    "ende": "2027-05-11T20:30:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "VHS Unterland, Affaltrach, Kulturhaus Obersulm, Rathausgasse 6-8, 74182 Obersulm",
+   "online": false,
+   "lat": 49.1334966,
+   "lon": 9.3784175
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-21"
+ },
+ {
   "id": "aim:271420SDD",
   "quelle": "aim",
   "titel": "Future Skills: Mit Python & Datenbanken die Welt von morgen gestalten (ab 14 Jahre)",
@@ -3920,6 +3994,45 @@
    "künstliche Intelligenz"
   ],
   "erstmalsGesehen": "2026-12-16"
+ },
+ {
+  "id": "ipai:ki-salon-workshop-vhs-ki-bei-der-planung-deiner-familienfeste",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP @ VHS: KI bei der Planung deiner Familienfeste",
+  "teaser": "Dieser Workshop ist euer Einstieg in die Welt der Künstlichen Intelligenz. Im Mittelpunkt steht das Fundament für alles Weitere: Wie spreche ich mit einer KI, damit sie mich wirklich versteht? Das sogenannte Prompten klingt nach Technik, ist im Kern aber vor allem eines: gute, klare Kommunikation…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-bei-der-planung-deiner-familienfeste/",
+  "themen": [
+   "ki"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-06-02T18:00:00+02:00",
+    "ende": "2027-06-02T20:00:00+02:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "VHS Unterland, Kochendorf, Altes Rathaus, Hauptstraße 4, Ratssaal, 74177 Bad Friedrichshall",
+   "online": false,
+   "lat": 49.2249204,
+   "lon": 9.2177854
+  },
+  "kosten": {
+   "euro": null,
+   "text": "siehe Anbieter"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "künstliche Intelligenz",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-21"
  },
  {
   "id": "hdf:272H207011",
