@@ -1,12 +1,12 @@
 {
-  "erstellt": "2026-12-21T10:02:25.977Z",
+  "erstellt": "2026-12-22T09:48:55.682Z",
   "lesemodus": "live",
   "quellen": [
     {
       "quelle": "aim",
       "name": "aim – Akademie für Innovative Bildung und Management",
       "ok": true,
-      "anzahlRoh": 90,
+      "anzahlRoh": 91,
       "anzahlAufgenommen": 41,
       "neu": [],
       "unsicher": [
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 214519
+      "dauerMs": 210048
     },
     {
       "quelle": "experimenta",
@@ -31,13 +31,13 @@
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1828
+      "dauerMs": 1372
     },
     {
       "quelle": "hdf",
       "name": "Haus der Familie Heilbronn",
       "ok": true,
-      "anzahlRoh": 983,
+      "anzahlRoh": 988,
       "anzahlAufgenommen": 51,
       "neu": [],
       "unsicher": [
@@ -60,22 +60,21 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 21146
+      "dauerMs": 17425
     },
     {
       "quelle": "ipai",
       "name": "IPAI – Innovation Park Artificial Intelligence",
       "ok": true,
       "anzahlRoh": 57,
-      "anzahlAufgenommen": 10,
+      "anzahlAufgenommen": 11,
       "neu": [
-        "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-2",
-        "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-3",
-        "ipai:ki-salon-workshop-vhs-ki-bei-der-planung-deiner-familienfeste"
+        "ipai:ki-salon-workshop-vhs-ki-in-der-reiseplanung",
+        "ipai:ki-salon-workshop-einstieg-google-gemini-vom-ersten-prompt-bis-zum-eigenen-workflow"
       ],
       "unsicher": [],
-      "dauerMs": 73844
+      "dauerMs": 63247
     }
   ],
-  "gesamt": 105
+  "gesamt": 106
 }

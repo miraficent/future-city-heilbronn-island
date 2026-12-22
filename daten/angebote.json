@@ -17,10 +17,6 @@
   "alterMin": 6,
   "termine": [
    {
-    "start": "2026-12-21T13:00:00+01:00",
-    "ende": "2026-12-21T13:35:00+01:00"
-   },
-   {
     "start": "2026-12-23T11:00:00+01:00",
     "ende": "2026-12-23T11:35:00+01:00"
    },
@@ -167,6 +163,22 @@
    {
     "start": "2027-05-22T11:30:00+02:00",
     "ende": "2027-05-22T12:05:00+02:00"
+   },
+   {
+    "start": "2027-05-24T13:00:00+02:00",
+    "ende": "2027-05-24T13:35:00+02:00"
+   },
+   {
+    "start": "2027-05-25T15:00:00+02:00",
+    "ende": "2027-05-25T15:35:00+02:00"
+   },
+   {
+    "start": "2027-05-28T13:00:00+02:00",
+    "ende": "2027-05-28T13:35:00+02:00"
+   },
+   {
+    "start": "2027-05-29T11:30:00+02:00",
+    "ende": "2027-05-29T12:05:00+02:00"
    },
    {
     "start": "2027-06-14T09:30:00+02:00",
@@ -1249,6 +1261,44 @@
    "Scratch"
   ],
   "erstmalsGesehen": "2026-11-15"
+ },
+ {
+  "id": "ipai:ki-salon-workshop-einstieg-google-gemini-vom-ersten-prompt-bis-zum-eigenen-workflow",
+  "quelle": "ipai",
+  "titel": "KI SALON WORKSHOP: Einstieg Google Gemini – Vom ersten Prompt bis zum eigenen Workflow",
+  "teaser": "In diesem kompakten Einsteiger-Workshop lernt ihr von den KI-Grundlagen und praxisnahen Prompting-Tipps über Google Workspace, eigene KI-Experten (Skills) und Gemini Notebook bis hin zu automatisierten No-Code-Agenten im Workspace Studio alles, um Gemini sicher und produktiv im Arbeitsalltag…",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-einstieg-google-gemini-vom-ersten-prompt-bis-zum-eigenen-workflow/",
+  "themen": [
+   "ki"
+  ],
+  "art": "workshop",
+  "zielgruppen": [
+   "erwachsene"
+  ],
+  "termine": [
+   {
+    "start": "2027-02-15T15:00:00+01:00",
+    "ende": "2027-02-15T17:00:00+01:00"
+   }
+  ],
+  "ort": {
+   "name": "IPAI",
+   "adresse": "IPAI Spaces, Im Zukunftspark 11/13, 74076 Heilbronn",
+   "online": false,
+   "lat": 49.1558958,
+   "lon": 9.207604
+  },
+  "kosten": {
+   "euro": 0,
+   "text": "kostenlos"
+  },
+  "status": "unbekannt",
+  "sicherheit": 0.9,
+  "ausloeser": [
+   "KI",
+   "Prompt"
+  ],
+  "erstmalsGesehen": "2026-12-22"
  },
  {
   "id": "hdf:261H116303",
@@ -3235,11 +3285,11 @@
   "erstmalsGesehen": "2026-12-16"
  },
  {
-  "id": "ipai:ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-2",
+  "id": "ipai:ki-salon-workshop-vhs-ki-in-der-reiseplanung",
   "quelle": "ipai",
   "titel": "KI SALON WORKSHOP @ VHS: KI in der Reiseplanung",
   "teaser": "Dieser Workshop ist euer Einstieg in die Welt der Künstlichen Intelligenz. Im Mittelpunkt steht das Fundament für alles Weitere: Wie spreche ich mit einer KI, damit sie mich wirklich versteht? Das sogenannte Prompten klingt nach Technik, ist im Kern aber vor allem eines: gute, klare Kommunikation…",
-  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-alltag-2/",
+  "url": "https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-in-der-reiseplanung/",
   "themen": [
    "ki"
   ],
@@ -3271,7 +3321,7 @@
    "künstliche Intelligenz",
    "Prompt"
   ],
-  "erstmalsGesehen": "2026-12-21"
+  "erstmalsGesehen": "2026-12-22"
  },
  {
   "id": "hdf:272H207019",
