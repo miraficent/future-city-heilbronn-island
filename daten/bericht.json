@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-22T09:48:55.682Z",
+  "erstellt": "2026-12-23T09:31:01.429Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 210048
+      "dauerMs": 203569
     },
     {
       "quelle": "experimenta",
@@ -31,7 +31,7 @@
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1372
+      "dauerMs": 1364
     },
     {
       "quelle": "hdf",
@@ -60,7 +60,7 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 17425
+      "dauerMs": 18301
     },
     {
       "quelle": "ipai",
@@ -68,12 +68,9 @@
       "ok": true,
       "anzahlRoh": 57,
       "anzahlAufgenommen": 11,
-      "neu": [
-        "ipai:ki-salon-workshop-vhs-ki-in-der-reiseplanung",
-        "ipai:ki-salon-workshop-einstieg-google-gemini-vom-ersten-prompt-bis-zum-eigenen-workflow"
-      ],
+      "neu": [],
       "unsicher": [],
-      "dauerMs": 63247
+      "dauerMs": 66467
     }
   ],
   "gesamt": 106

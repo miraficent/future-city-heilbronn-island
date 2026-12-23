@@ -109,6 +109,10 @@
     "ende": "2027-03-18T10:05:00+01:00"
    },
    {
+    "start": "2027-03-23T15:00:00+01:00",
+    "ende": "2027-03-23T15:35:00+01:00"
+   },
+   {
     "start": "2027-03-24T12:00:00+01:00",
     "ende": "2027-03-24T12:35:00+01:00"
    },
@@ -376,7 +380,7 @@
    "euro": 0,
    "text": "kostenlos"
   },
-  "status": "frei",
+  "status": "wenige",
   "sicherheit": 0.9,
   "ausloeser": [
    "KI"
@@ -1896,7 +1900,7 @@
    "euro": 30,
    "text": "30 €"
   },
-  "status": "frei",
+  "status": "wenige",
   "sicherheit": 0.5,
   "ausloeser": [
    "Informatik"
