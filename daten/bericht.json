@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-23T09:31:01.429Z",
+  "erstellt": "2026-12-24T09:48:25.294Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,7 +18,7 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 203569
+      "dauerMs": 209182
     },
     {
       "quelle": "experimenta",
@@ -31,7 +31,7 @@
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1364
+      "dauerMs": 1376
     },
     {
       "quelle": "hdf",
@@ -60,7 +60,7 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 18301
+      "dauerMs": 20017
     },
     {
       "quelle": "ipai",
@@ -70,7 +70,7 @@
       "anzahlAufgenommen": 11,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 66467
+      "dauerMs": 59700
     }
   ],
   "gesamt": 106

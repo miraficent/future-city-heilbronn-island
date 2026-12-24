@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:aim-271430GBL-20270301T160000Z@cosmos-entdecker
-DTSTAMP:20261223T093551Z
+DTSTAMP:20261224T095315Z
 DTSTART:20270301T160000Z
 DTEND:20270301T193000Z
 SUMMARY:Games im Unterricht – Impulse für den Einstieg in Game-based Lea
@@ -26,7 +26,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Games-im-Unterricht-Impulse-fue
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430ZGBL-20270306T080000Z@cosmos-entdecker
-DTSTAMP:20261223T093551Z
+DTSTAMP:20261224T095315Z
 DTSTART:20270306T080000Z
 DTEND:20270306T153000Z
 SUMMARY:Zukunftswerkstatt: Game-based Learning im Unterricht umsetzen – L
@@ -44,7 +44,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Zukunftswerkstatt-Game-based-Le
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207017-20270320T090000Z@cosmos-entdecker
-DTSTAMP:20261223T093551Z
+DTSTAMP:20261224T095315Z
 DTSTART:20270320T090000Z
 DTEND:20270320T113000Z
 SUMMARY:Bildschirm-Detektive: Gemeinsam die Tricks von Games und Social Med
@@ -62,7 +62,7 @@ URL:https://hdf-hn.de/kurs/bildschirm-detektive-gemeinsam-die-tricks-von-ga
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207019-20270415T170000Z@cosmos-entdecker
-DTSTAMP:20261223T093551Z
+DTSTAMP:20261224T095315Z
 DTSTART:20270415T170000Z
 DTEND:20270415T183000Z
 SUMMARY:Design your Tech Family Life – Was ist Hype\, was hilft wirklich?
