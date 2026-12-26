@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-hallo-chatgpt-20270112T130000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270112T130000Z
 DTEND:20270112T160000Z
 SUMMARY:KI SALON WORKSHOP: Hallo ChatGPT!
@@ -23,7 +23,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-hallo-chatgpt/
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270112T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270112T153000Z
 DTEND:20270112T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -41,7 +41,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270119T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270119T153000Z
 DTEND:20270119T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -59,7 +59,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270126T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270126T153000Z
 DTEND:20270126T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -77,7 +77,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420SC-20270202T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270202T153000Z
 DTEND:20270202T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -95,7 +95,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420PY-20270113T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270113T153000Z
 DTEND:20270113T171000Z
 SUMMARY:Programmieren lernen mit Python (12–16 Jahre)
@@ -112,7 +112,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420PY-20270127T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270127T153000Z
 DTEND:20270127T171000Z
 SUMMARY:Programmieren lernen mit Python (12–16 Jahre)
@@ -129,7 +129,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262420PY-20270203T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270203T153000Z
 DTEND:20270203T171000Z
 SUMMARY:Programmieren lernen mit Python (12–16 Jahre)
@@ -146,7 +146,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Programmieren-lernen-mit-Python
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410ZGR-20270116T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270116T090000Z
 DTEND:20270116T153000Z
 SUMMARY:Zukunftswerkstatt: Generative KI trifft Grundschulalltag
@@ -163,7 +163,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Zukunftswerkstatt-Generative-KI
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207007-20270116T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270116T090000Z
 DTEND:20270116T103000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -179,7 +179,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207007-20270123T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -195,7 +195,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207016-20270116T113000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270116T113000Z
 DTEND:20270116T130000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -211,7 +211,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207016-20270123T113000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270123T113000Z
 DTEND:20270123T130000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -227,7 +227,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207017-20270116T133000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270116T133000Z
 DTEND:20270116T150000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -243,7 +243,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207017-20270123T133000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270123T133000Z
 DTEND:20270123T150000Z
 SUMMARY:Roboter - Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -259,7 +259,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-was-sieht-ki-20270118T130000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270118T130000Z
 DTEND:20270118T150000Z
 SUMMARY:KI SALON WORKSHOP: Was sieht KI? Moderne Kunst gemeinsam entdecken
@@ -274,7 +274,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-was-sieht-ki/
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410ZKT-20270125T083000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270125T083000Z
 DTEND:20270125T150000Z
 SUMMARY:Zukunftswerkstatt: Die smarte Kita – Planung und Organisation ver
@@ -291,7 +291,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Zukunftswerkstatt-Die-smarte-Ki
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KIKT-20270125T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270125T153000Z
 DTEND:20270125T184500Z
 SUMMARY:KI in der Kita? Chancen\, Fragen und erste Erfahrungen
@@ -309,7 +309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-special-kunstverein-heilbronn-crosslucid-20270129T140000Z
  @cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270129T140000Z
 DTEND:20270129T160000Z
 SUMMARY:KI SALON SPECIAL @ Kunstverein Heilbronn CROSSLUCID
@@ -326,7 +326,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-special-kunstverein-heilbronn
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H207008-20270130T083000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270130T083000Z
 DTEND:20270130T103000Z
 SUMMARY:Spielerisch mit ScratchJunior eine grünere\, saubere Welt programm
@@ -344,7 +344,7 @@ URL:https://hdf-hn.de/kurs/spielerisch-mit-scratchjunior-eine-gruenere-saub
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430UN-20270203T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270203T143000Z
 DTEND:20270203T183000Z
 SUMMARY:Spieleentwicklung mit Unity für Einsteiger (10–14 Jahre)
@@ -362,7 +362,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-special-kinostar-arthaus-finding-connection-20270203T1730
  00Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270203T173000Z
 DTEND:20270203T193000Z
 SUMMARY:KI SALON SPECIAL @ Kinostar Arthaus „Finding Connection“
@@ -379,7 +379,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-special-kinostar-arthaus-find
 END:VEVENT
 BEGIN:VEVENT
 UID:experimenta-maker-faire-20270206T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270206T090000Z
 DTEND:20270206T170000Z
 SUMMARY:Maker Faire ® Heilbronn 2027
@@ -395,7 +395,7 @@ URL:https://www.experimenta.science/besuchen/veranstaltungskalender/maker-f
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993AOGD-20270208T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270208T080000Z
 DTEND:20270208T141500Z
 SUMMARY:Juniorakademie: Von der Idee zum Spiel – Game-Design mit Unity (K
@@ -413,7 +413,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Von-der-Idee-zum
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993AOGD-20270209T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270209T080000Z
 DTEND:20270209T141500Z
 SUMMARY:Juniorakademie: Von der Idee zum Spiel – Game-Design mit Unity (K
@@ -431,7 +431,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Von-der-Idee-zum
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993AOGD-20270210T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270210T080000Z
 DTEND:20270210T141500Z
 SUMMARY:Juniorakademie: Von der Idee zum Spiel – Game-Design mit Unity (K
@@ -449,7 +449,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Von-der-Idee-zum
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993AOGD-20270211T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270211T080000Z
 DTEND:20270211T141500Z
 SUMMARY:Juniorakademie: Von der Idee zum Spiel – Game-Design mit Unity (K
@@ -467,7 +467,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Von-der-Idee-zum
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430CYC1-20270209T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270209T080000Z
 DTEND:20270209T140000Z
 SUMMARY:Craft Your City – Baue deine nachhaltige und smarte Traumstadt (1
@@ -485,7 +485,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Craft-Your-City-Baue-deine-nach
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430CYC1-20270210T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270210T080000Z
 DTEND:20270210T140000Z
 SUMMARY:Craft Your City – Baue deine nachhaltige und smarte Traumstadt (1
@@ -503,7 +503,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Craft-Your-City-Baue-deine-nach
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430CYC1-20270211T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270211T080000Z
 DTEND:20270211T140000Z
 SUMMARY:Craft Your City – Baue deine nachhaltige und smarte Traumstadt (1
@@ -521,7 +521,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Craft-Your-City-Baue-deine-nach
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JGCS-20270210T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270210T080000Z
 DTEND:20270210T141500Z
 SUMMARY:Juniorakademie: Code your Story – Interaktive Geschichten mit Scr
@@ -539,7 +539,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Code-your-Story-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JGCS-20270211T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270211T080000Z
 DTEND:20270211T141500Z
 SUMMARY:Juniorakademie: Code your Story – Interaktive Geschichten mit Scr
@@ -557,7 +557,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Code-your-Story-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JGCS-20270212T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270212T080000Z
 DTEND:20270212T141500Z
 SUMMARY:Juniorakademie: Code your Story – Interaktive Geschichten mit Scr
@@ -576,7 +576,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-202
  70210T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270210T120000Z
 DTEND:20270210T153000Z
 SUMMARY:KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter
@@ -593,7 +593,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-robotik-ki-baue-dein
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270211T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270211T080000Z
 DTEND:20270211T090000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -611,7 +611,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270211T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270211T090000Z
 DTEND:20270211T113000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -629,7 +629,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270212T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270212T080000Z
 DTEND:20270212T090000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -647,7 +647,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305008-20270212T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270212T090000Z
 DTEND:20270212T113000Z
 SUMMARY:KinderFerienBox: Wie funktionieren Roboter und wie werden sie progr
@@ -666,7 +666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-robotik-ki-baue-deinen-eigenen-pib-roboter-2-2-2
  0270211T083000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270211T083000Z
 DTEND:20270211T120000Z
 SUMMARY:KI SALON WORKSHOP: Robotik & KI – Baue deinen eigenen pib-Roboter
@@ -684,7 +684,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-robotik-ki-baue-dein
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-261H305006-20270213T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270213T090000Z
 DTEND:20270213T120000Z
 SUMMARY:KinderFerienBox: Programmieren Lernen - Scratch
@@ -701,7 +701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-einstieg-google-gemini-vom-ersten-prompt-bis-zum
  -eigenen-workflow-20270215T140000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270215T140000Z
 DTEND:20270215T160000Z
 SUMMARY:KI SALON WORKSHOP: Einstieg Google Gemini – Vom ersten Prompt bis
@@ -719,7 +719,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-einstieg-google-gemi
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK1-20270217T140000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270217T140000Z
 DTEND:20270217T153000Z
 SUMMARY:Robotik zum Anfassen 1 – analoges Programmieren ganz ohne Bildsch
@@ -737,7 +737,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-1-analoges
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK1-20270224T140000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270224T140000Z
 DTEND:20270224T153000Z
 SUMMARY:Robotik zum Anfassen 1 – analoges Programmieren ganz ohne Bildsch
@@ -755,7 +755,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-1-analoges
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK1-20270303T140000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270303T140000Z
 DTEND:20270303T153000Z
 SUMMARY:Robotik zum Anfassen 1 – analoges Programmieren ganz ohne Bildsch
@@ -773,7 +773,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-1-analoges
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207001-20270220T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270220T090000Z
 DTEND:20270220T110000Z
 SUMMARY:Data Literacy for Kids: Trends und Anteile
@@ -789,7 +789,7 @@ URL:https://hdf-hn.de/kurs/data-literacy-for-kids-trends-und-anteile-272H20
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207001-20270221T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270221T090000Z
 DTEND:20270221T110000Z
 SUMMARY:Data Literacy for Kids: Trends und Anteile
@@ -805,7 +805,7 @@ URL:https://hdf-hn.de/kurs/data-literacy-for-kids-trends-und-anteile-272H20
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270223T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270223T153000Z
 DTEND:20270223T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -823,7 +823,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270302T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270302T153000Z
 DTEND:20270302T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -841,7 +841,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270309T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270309T153000Z
 DTEND:20270309T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -859,7 +859,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270316T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270316T153000Z
 DTEND:20270316T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -877,7 +877,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270323T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270323T153000Z
 DTEND:20270323T171000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -895,7 +895,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270406T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270406T143000Z
 DTEND:20270406T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -913,7 +913,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270413T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270413T143000Z
 DTEND:20270413T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -931,7 +931,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270420T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270420T143000Z
 DTEND:20270420T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -949,7 +949,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270427T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270427T143000Z
 DTEND:20270427T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -967,7 +967,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270504T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270504T143000Z
 DTEND:20270504T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -985,7 +985,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270511T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270511T143000Z
 DTEND:20270511T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -1003,7 +1003,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270601T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270601T143000Z
 DTEND:20270601T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -1021,7 +1021,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270615T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270615T143000Z
 DTEND:20270615T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -1039,7 +1039,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270622T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270622T143000Z
 DTEND:20270622T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -1057,7 +1057,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270629T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270629T143000Z
 DTEND:20270629T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -1075,7 +1075,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SC-20270706T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270706T143000Z
 DTEND:20270706T161000Z
 SUMMARY:Visuelle Programmierung mit Scratch – Reise zum Planeten Mars (8
@@ -1093,7 +1093,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Visuelle-Programmierung-mit-Scr
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410DD-20270223T160000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270223T160000Z
 DTEND:20270223T191500Z
 SUMMARY:KI als Entlastung in der Schulverwaltung – Datenschutz- und Dokum
@@ -1111,7 +1111,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-als-Entlastung-in-der-Schulv
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410DD-20270226T130000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270226T130000Z
 DTEND:20270226T180000Z
 SUMMARY:KI als Entlastung in der Schulverwaltung – Datenschutz- und Dokum
@@ -1129,7 +1129,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-als-Entlastung-in-der-Schulv
 END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-community-event-22-20270223T163000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270223T163000Z
 DTEND:20270223T193000Z
 SUMMARY:KI SALON COMMUNITY EVENT #22
@@ -1144,7 +1144,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-community-event-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410HBL-20270224T160000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270224T160000Z
 DTEND:20270224T173000Z
 SUMMARY:Sicher durch den KI-Dschungel: Digitale Tools gezielt im Unterricht
@@ -1162,7 +1162,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Sicher-durch-den-KI-Dschungel-D
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410HBL-20270312T140000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270312T140000Z
 DTEND:20270312T193000Z
 SUMMARY:Sicher durch den KI-Dschungel: Digitale Tools gezielt im Unterricht
@@ -1180,7 +1180,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Sicher-durch-den-KI-Dschungel-D
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410HBL-20270414T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270414T150000Z
 DTEND:20270414T173000Z
 SUMMARY:Sicher durch den KI-Dschungel: Digitale Tools gezielt im Unterricht
@@ -1198,7 +1198,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Sicher-durch-den-KI-Dschungel-D
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270225T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270225T153000Z
 DTEND:20270225T171000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1216,7 +1216,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270304T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270304T153000Z
 DTEND:20270304T171000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1234,7 +1234,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270311T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270311T153000Z
 DTEND:20270311T171000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1252,7 +1252,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270318T153000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270318T153000Z
 DTEND:20270318T171000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1270,7 +1270,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270408T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270408T143000Z
 DTEND:20270408T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1288,7 +1288,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270415T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270415T143000Z
 DTEND:20270415T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1306,7 +1306,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270422T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270422T143000Z
 DTEND:20270422T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1324,7 +1324,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270429T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270429T143000Z
 DTEND:20270429T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1342,7 +1342,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270513T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270513T143000Z
 DTEND:20270513T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1360,7 +1360,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270603T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270603T143000Z
 DTEND:20270603T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1378,7 +1378,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270617T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270617T143000Z
 DTEND:20270617T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1396,7 +1396,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270624T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270624T143000Z
 DTEND:20270624T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1414,7 +1414,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270701T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270701T143000Z
 DTEND:20270701T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1432,7 +1432,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270708T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270708T143000Z
 DTEND:20270708T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1450,7 +1450,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420FE-20270715T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270715T143000Z
 DTEND:20270715T161000Z
 SUMMARY:Code your Chat – Entwickle deine eigene Messenger-Web-App (13–1
@@ -1468,7 +1468,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Code-your-Chat-Entwickle-deine-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KK-20270225T161500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270225T161500Z
 DTEND:20270225T180000Z
 SUMMARY:KI kreativ – mit Klang neue Zugänge im Unterricht schaffen
@@ -1485,7 +1485,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-kreativ-mit-Klang-neue-Zugae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KK-20270304T161500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270304T161500Z
 DTEND:20270304T193000Z
 SUMMARY:KI kreativ – mit Klang neue Zugänge im Unterricht schaffen
@@ -1502,7 +1502,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-kreativ-mit-Klang-neue-Zugae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KK-20270311T161500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270311T161500Z
 DTEND:20270311T193000Z
 SUMMARY:KI kreativ – mit Klang neue Zugänge im Unterricht schaffen
@@ -1519,7 +1519,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-kreativ-mit-Klang-neue-Zugae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KK-20270318T161500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270318T161500Z
 DTEND:20270318T193000Z
 SUMMARY:KI kreativ – mit Klang neue Zugänge im Unterricht schaffen
@@ -1536,7 +1536,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-kreativ-mit-Klang-neue-Zugae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430GBL-20270301T160000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270301T160000Z
 DTEND:20270301T193000Z
 SUMMARY:Games im Unterricht – Impulse für den Einstieg in Game-based Lea
@@ -1554,7 +1554,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Games-im-Unterricht-Impulse-fue
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KIP-20270305T133000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270305T133000Z
 DTEND:20270305T170000Z
 SUMMARY:Parasoziale Beziehungen und KI – Wenn Werkzeuge zu sozialen Inter
@@ -1571,7 +1571,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Parasoziale-Beziehungen-und-KI/
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KIP-20270306T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270306T080000Z
 DTEND:20270306T113000Z
 SUMMARY:Parasoziale Beziehungen und KI – Wenn Werkzeuge zu sozialen Inter
@@ -1588,7 +1588,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Parasoziale-Beziehungen-und-KI/
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207022-20270305T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270305T150000Z
 DTEND:20270305T170000Z
 SUMMARY:Programmieren lernen in vier Modulen - Scratch
@@ -1604,7 +1604,7 @@ URL:https://hdf-hn.de/kurs/programmieren-lernen-in-vier-modulen-scratch-272
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207022-20270312T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270312T150000Z
 DTEND:20270312T170000Z
 SUMMARY:Programmieren lernen in vier Modulen - Scratch
@@ -1620,7 +1620,7 @@ URL:https://hdf-hn.de/kurs/programmieren-lernen-in-vier-modulen-scratch-272
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207022-20270319T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270319T150000Z
 DTEND:20270319T170000Z
 SUMMARY:Programmieren lernen in vier Modulen - Scratch
@@ -1636,7 +1636,7 @@ URL:https://hdf-hn.de/kurs/programmieren-lernen-in-vier-modulen-scratch-272
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207022-20270409T140000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270409T140000Z
 DTEND:20270409T160000Z
 SUMMARY:Programmieren lernen in vier Modulen - Scratch
@@ -1652,7 +1652,7 @@ URL:https://hdf-hn.de/kurs/programmieren-lernen-in-vier-modulen-scratch-272
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271430ZGBL-20270306T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270306T080000Z
 DTEND:20270306T153000Z
 SUMMARY:Zukunftswerkstatt: Game-based Learning im Unterricht umsetzen – L
@@ -1670,7 +1670,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Zukunftswerkstatt-Game-based-Le
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JLMM-20270306T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270306T080000Z
 DTEND:20270306T150000Z
 SUMMARY:Juniorakademie: Mensch\, Maschine\, Moral – Was unterscheidet uns
@@ -1688,7 +1688,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Mensch-Maschine-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207002-20270306T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270306T090000Z
 DTEND:20270306T103000Z
 SUMMARY:KI erlaubt! - Aber wie?
@@ -1703,7 +1703,7 @@ URL:https://hdf-hn.de/kurs/ki-erlaubt-aber-wie-272H207002/
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SG-20270310T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270310T150000Z
 DTEND:20270310T181500Z
 SUMMARY:Talking Plants – Programmiere deine Pflanze\, bis sie spricht (12
@@ -1721,7 +1721,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Talking-Plants-Programmiere-dei
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207003-20270320T083000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270320T083000Z
 DTEND:20270320T110000Z
 SUMMARY:Abenteuerlich Programmieren lernen mit dem Elefanten
@@ -1738,7 +1738,7 @@ URL:https://hdf-hn.de/kurs/abenteuerlich-programmieren-lernen-mit-dem-elefa
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207017-20270320T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270320T090000Z
 DTEND:20270320T113000Z
 SUMMARY:Bildschirm-Detektive: Gemeinsam die Tricks von Games und Social Med
@@ -1756,7 +1756,7 @@ URL:https://hdf-hn.de/kurs/bildschirm-detektive-gemeinsam-die-tricks-von-ga
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993KIEK-20270330T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270330T070000Z
 DTEND:20270330T131500Z
 SUMMARY:Juniorakademie: Einstieg in die Künstliche Intelligenz (Kl. 9-10)
@@ -1773,7 +1773,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Einstieg-in-die-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993KIEK-20270331T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270331T070000Z
 DTEND:20270331T131500Z
 SUMMARY:Juniorakademie: Einstieg in die Künstliche Intelligenz (Kl. 9-10)
@@ -1790,7 +1790,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Einstieg-in-die-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993KIEK-20270401T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270401T070000Z
 DTEND:20270401T131500Z
 SUMMARY:Juniorakademie: Einstieg in die Künstliche Intelligenz (Kl. 9-10)
@@ -1807,7 +1807,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Einstieg-in-die-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JKCK-20270330T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270330T070000Z
 DTEND:20270330T131500Z
 SUMMARY:Juniorakademie: Code & Kreativität – Webentwicklung mit HTML\, C
@@ -1825,7 +1825,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Code-Kreativitae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JKCK-20270331T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270331T070000Z
 DTEND:20270331T131500Z
 SUMMARY:Juniorakademie: Code & Kreativität – Webentwicklung mit HTML\, C
@@ -1843,7 +1843,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Code-Kreativitae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JKCK-20270401T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270401T070000Z
 DTEND:20270401T131500Z
 SUMMARY:Juniorakademie: Code & Kreativität – Webentwicklung mit HTML\, C
@@ -1861,7 +1861,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Code-Kreativitae
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JKCK-20270402T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270402T070000Z
 DTEND:20270402T131500Z
 SUMMARY:Juniorakademie: Code & Kreativität – Webentwicklung mit HTML\, C
@@ -1879,7 +1879,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Code-Kreativitae
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H306004-20270330T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270330T080000Z
 DTEND:20270330T100000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -1897,7 +1897,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H306004-20270331T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270331T080000Z
 DTEND:20270331T100000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -1915,7 +1915,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H306005-20270330T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270330T120000Z
 DTEND:20270330T140000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -1933,7 +1933,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H306005-20270331T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270331T120000Z
 DTEND:20270331T140000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -1951,7 +1951,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H306006-20270401T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270401T090000Z
 DTEND:20270401T113000Z
 SUMMARY:KInderFerienBox Forscherwerkstatt Roboter - stecken\, entdecken\, v
@@ -1969,7 +1969,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-forscherwerkstatt-roboter-stecke
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK2-20270407T130000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270407T130000Z
 DTEND:20270407T143000Z
 SUMMARY:Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programm
@@ -1987,7 +1987,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-2vom-analo
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK2-20270414T130000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270414T130000Z
 DTEND:20270414T143000Z
 SUMMARY:Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programm
@@ -2005,7 +2005,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-2vom-analo
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420RK2-20270421T130000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270421T130000Z
 DTEND:20270421T143000Z
 SUMMARY:Robotik zum Anfassen 2 – vom analogen ins symbolbasierte Programm
@@ -2023,7 +2023,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Robotik-zum-Anfassen-2vom-analo
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207007-20270410T081500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270410T081500Z
 DTEND:20270410T094500Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 1
@@ -2039,7 +2039,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207007-20270417T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270417T080000Z
 DTEND:20270417T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 1
@@ -2055,7 +2055,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207008-20270411T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270411T080000Z
 DTEND:20270411T100000Z
 SUMMARY:Data Literacy for Kids: KI clever nutzen
@@ -2072,7 +2072,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-vhs-ki-in-der-reiseplanung-20270413T160000Z@cosm
  os-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270413T160000Z
 DTEND:20270413T180000Z
 SUMMARY:KI SALON WORKSHOP @ VHS: KI in der Reiseplanung
@@ -2089,7 +2089,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-in-der-reisep
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207019-20270415T170000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270415T170000Z
 DTEND:20270415T183000Z
 SUMMARY:Design your Tech Family Life – Was ist Hype\, was hilft wirklich?
@@ -2107,7 +2107,7 @@ URL:https://hdf-hn.de/kurs/design-your-tech-family-life-was-ist-hype-was-hi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207018-20270417T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270417T073000Z
 DTEND:20270417T100000Z
 SUMMARY:Kids\, Klicks & Wohlbefinden - Wie Social Media und KI Ernährung\,
@@ -2125,7 +2125,7 @@ URL:https://hdf-hn.de/kurs/kids-klicks-wohlbefinden-wie-social-media-und-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270423T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270423T124500Z
 DTEND:20270423T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2142,7 +2142,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270430T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270430T124500Z
 DTEND:20270430T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2159,7 +2159,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270507T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270507T124500Z
 DTEND:20270507T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2176,7 +2176,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270514T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270514T124500Z
 DTEND:20270514T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2193,7 +2193,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270604T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270604T124500Z
 DTEND:20270604T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2210,7 +2210,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270611T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270611T124500Z
 DTEND:20270611T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2227,7 +2227,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H116102-20270618T124500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270618T124500Z
 DTEND:20270618T140000Z
 SUMMARY:Maxi-MINTies -  Entdeckungsreise durch die Welt der Informatik
@@ -2244,7 +2244,7 @@ URL:https://hdf-hn.de/kurs/maxi-minties-entdeckungsreise-durch-die-welt-der
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20270423T133000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270423T133000Z
 DTEND:20270423T183000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2262,7 +2262,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20270424T063000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270424T063000Z
 DTEND:20270424T140000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2280,7 +2280,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20270610T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270610T150000Z
 DTEND:20270610T181500Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2298,7 +2298,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20270615T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270615T150000Z
 DTEND:20270615T181500Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2316,7 +2316,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20271006T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20271006T150000Z
 DTEND:20271006T183000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2334,7 +2334,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20271112T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20271112T143000Z
 DTEND:20271112T193000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2352,7 +2352,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20271113T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20271113T073000Z
 DTEND:20271113T150000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2370,7 +2370,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20280523T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20280523T150000Z
 DTEND:20280523T183000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2388,7 +2388,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410SQR-20281113T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20281113T073000Z
 DTEND:20281113T150000Z
 SUMMARY:Schule in Zeiten von KI strategisch führen – eine Qualifizierung
@@ -2406,7 +2406,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Schule-in-Zeiten-von-KI-strateg
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20270424T063000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270424T063000Z
 DTEND:20270424T140000Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2423,7 +2423,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20270602T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270602T150000Z
 DTEND:20270602T181500Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2440,7 +2440,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20270922T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270922T150000Z
 DTEND:20270922T181500Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2457,7 +2457,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20271027T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20271027T150000Z
 DTEND:20271027T181500Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2474,7 +2474,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20271124T160000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20271124T160000Z
 DTEND:20271124T191500Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2491,7 +2491,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20280119T170000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20280119T170000Z
 DTEND:20280119T191500Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2508,7 +2508,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20280219T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20280219T073000Z
 DTEND:20280219T150000Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2525,7 +2525,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20280311T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20280311T073000Z
 DTEND:20280311T150000Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2542,7 +2542,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410LQR-20281018T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20281018T150000Z
 DTEND:20281018T181500Z
 SUMMARY:Lehren und Lernen im KI-Zeitalter – eine Qualifizierungsreihe fü
@@ -2559,7 +2559,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Lehren-und-Lernen-im-KI-Zeitalt
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271993JEWP-20270424T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270424T070000Z
 DTEND:20270424T140000Z
 SUMMARY:Juniorakademie: Entdecke die Welt des Programmierens – Vom ersten
@@ -2577,7 +2577,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Entdecke-die-Wel
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207009-20270424T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270424T073000Z
 DTEND:20270424T100000Z
 SUMMARY:Programmieren mit OctoStudio: Das Obstsalat-Fangspiel für kleine K
@@ -2595,7 +2595,7 @@ URL:https://hdf-hn.de/kurs/programmieren-mit-octostudio-das-obstsalat-fangs
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410FK-20270429T143000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270429T143000Z
 DTEND:20270429T174500Z
 SUMMARY:Feedback-Tools im Unterricht: gestern analog\, heute digital – un
@@ -2613,7 +2613,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Feedback-Tools-im-Unterricht-ge
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207010-20270508T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -2629,7 +2629,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207010-20270515T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270515T080000Z
 DTEND:20270515T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -2646,7 +2646,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-vhs-ki-als-smarter-assistent-in-kueche-und-allta
  g-3-20270511T163000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270511T163000Z
 DTEND:20270511T183000Z
 SUMMARY:KI SALON WORKSHOP @ VHS: KI als smarter Assistent in Küche und All
@@ -2665,7 +2665,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-als-smarter-a
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SDD-20270524T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270524T070000Z
 DTEND:20270524T120000Z
 SUMMARY:Future Skills: Mit Python & Datenbanken die Welt von morgen gestalt
@@ -2683,7 +2683,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Future-Skills-Mit-Python-Datenb
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SDD-20270526T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270526T070000Z
 DTEND:20270526T120000Z
 SUMMARY:Future Skills: Mit Python & Datenbanken die Welt von morgen gestalt
@@ -2701,7 +2701,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Future-Skills-Mit-Python-Datenb
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271420SDD-20270605T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270605T070000Z
 DTEND:20270605T120000Z
 SUMMARY:Future Skills: Mit Python & Datenbanken die Welt von morgen gestalt
@@ -2719,7 +2719,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Future-Skills-Mit-Python-Datenb
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271470SIT-20270525T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270525T070000Z
 DTEND:20270525T140000Z
 SUMMARY:IT erleben statt nur verstehen - Ein Besuch im IT Education Center 
@@ -2737,7 +2737,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/IT-erleben-statt-nur-verstehen-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H307004-20270525T133000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270525T133000Z
 DTEND:20270525T163000Z
 SUMMARY:KInderFerienBox Forscherwerkstatt KI - die Welt der Technik und kü
@@ -2756,7 +2756,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ipai-ki-salon-workshop-vhs-ki-bei-der-planung-deiner-familienfeste-2027
  0602T160000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270602T160000Z
 DTEND:20270602T180000Z
 SUMMARY:KI SALON WORKSHOP @ VHS: KI bei der Planung deiner Familienfeste
@@ -2774,7 +2774,7 @@ URL:https://ipai-foundation.ai/event/ki-salon-workshop-vhs-ki-bei-der-planu
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207011-20270605T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270605T080000Z
 DTEND:20270605T100000Z
 SUMMARY:Data Literacy for Kids: Von Bausteinen zum Balkendiagramm
@@ -2791,7 +2791,7 @@ URL:https://hdf-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balken
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207011-20270606T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270606T080000Z
 DTEND:20270606T100000Z
 SUMMARY:Data Literacy for Kids: Von Bausteinen zum Balkendiagramm
@@ -2808,7 +2808,7 @@ URL:https://hdf-hn.de/kurs/data-literacy-for-kids-von-bausteinen-zum-balken
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-271410KR-20270608T150000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270608T150000Z
 DTEND:20270608T181500Z
 SUMMARY:KI-Recht in der Schule – Künstliche Intelligenz verantwortungsvo
@@ -2824,7 +2824,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-Recht-in-der-Schule/271410KR
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207012-20270612T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270612T070000Z
 DTEND:20270612T104500Z
 SUMMARY:Programmiere deine eigenen lustigen Spiele mit ScratchJunior
@@ -2841,7 +2841,7 @@ URL:https://hdf-hn.de/kurs/programmiere-deine-eigenen-lustigen-spiele-mit-s
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262410KID-20270614T131500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270614T131500Z
 DTEND:20270614T163000Z
 SUMMARY:KI im DaZ/DaF Unterricht: Chancen für Vielfalt und Bildungsgerecht
@@ -2859,7 +2859,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-im-DaZDaF-Unterricht-Chancen
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-262410KID-20270624T131500Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270624T131500Z
 DTEND:20270624T163000Z
 SUMMARY:KI im DaZ/DaF Unterricht: Chancen für Vielfalt und Bildungsgerecht
@@ -2877,7 +2877,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/KI-im-DaZDaF-Unterricht-Chancen
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207013-20270619T073000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270619T073000Z
 DTEND:20270619T093000Z
 SUMMARY:Eine zauberhafte Heimreise mit ScratchJunior programmieren
@@ -2894,7 +2894,7 @@ URL:https://hdf-hn.de/kurs/eine-zauberhafte-heimreise-mit-scratchjunior-pro
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207023-20270619T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270619T080000Z
 DTEND:20270619T110000Z
 SUMMARY:Programmieren Lernen - Scratch
@@ -2909,7 +2909,7 @@ URL:https://hdf-hn.de/kurs/programmieren-lernen-scratch-272H207023/
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207014-20270626T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270626T080000Z
 DTEND:20270626T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 1
@@ -2925,7 +2925,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207014-20270703T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270703T080000Z
 DTEND:20270703T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 1
@@ -2941,7 +2941,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207015-20270710T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270710T070000Z
 DTEND:20270710T104500Z
 SUMMARY:Spielerisch programmieren mit OctoStudio
@@ -2957,7 +2957,7 @@ URL:https://hdf-hn.de/kurs/spielerisch-programmieren-mit-octostudio-272H207
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207016-20270717T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270717T080000Z
 DTEND:20270717T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -2973,7 +2973,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H207016-20270724T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270724T080000Z
 DTEND:20270724T093000Z
 SUMMARY:Roboter – Verstehen\, Programmieren\, Entdecken - Stufe 2
@@ -2989,7 +2989,7 @@ URL:https://hdf-hn.de/kurs/roboter-verstehen-programmieren-entdecken-stufe-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993XMC-20270802T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270802T070000Z
 DTEND:20270802T131500Z
 SUMMARY:Juniorakademie: Microcontroller und Elektronik (Kl. 7-8)
@@ -3006,7 +3006,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Microcontroller-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993XMC-20270803T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270803T070000Z
 DTEND:20270803T131500Z
 SUMMARY:Juniorakademie: Microcontroller und Elektronik (Kl. 7-8)
@@ -3023,7 +3023,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Microcontroller-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993XMC-20270804T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270804T070000Z
 DTEND:20270804T131500Z
 SUMMARY:Juniorakademie: Microcontroller und Elektronik (Kl. 7-8)
@@ -3040,7 +3040,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Microcontroller-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993JECI-20270802T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270802T070000Z
 DTEND:20270802T131500Z
 SUMMARY:Juniorakademie: Vom ersten Code zur eigenen Idee – Programmieren 
@@ -3058,7 +3058,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Vom-ersten-Code-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993JECI-20270803T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270803T070000Z
 DTEND:20270803T131500Z
 SUMMARY:Juniorakademie: Vom ersten Code zur eigenen Idee – Programmieren 
@@ -3076,7 +3076,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Vom-ersten-Code-
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993JECI-20270804T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270804T070000Z
 DTEND:20270804T131500Z
 SUMMARY:Juniorakademie: Vom ersten Code zur eigenen Idee – Programmieren 
@@ -3094,7 +3094,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Vom-ersten-Code-
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H308004-20270905T080000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270905T080000Z
 DTEND:20270905T110000Z
 SUMMARY:KInderFerienBox Programmieren Lernen - Scratch
@@ -3110,7 +3110,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-programmieren-lernen-scratch-272
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993RESC-20270906T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270906T070000Z
 DTEND:20270906T131500Z
 SUMMARY:Juniorakademie: Smart City Lab – Bauen\, Coden\, Zukunft gestalte
@@ -3128,7 +3128,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Smart-City-Lab-K
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993RESC-20270907T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270907T070000Z
 DTEND:20270907T131500Z
 SUMMARY:Juniorakademie: Smart City Lab – Bauen\, Coden\, Zukunft gestalte
@@ -3146,7 +3146,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Smart-City-Lab-K
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-272993RESC-20270908T070000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270908T070000Z
 DTEND:20270908T131500Z
 SUMMARY:Juniorakademie: Smart City Lab – Bauen\, Coden\, Zukunft gestalte
@@ -3164,7 +3164,7 @@ URL:https://www.aim-akademie.org/kurse/kurs/Juniorakademie-Smart-City-Lab-K
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H308008-20270906T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270906T120000Z
 DTEND:20270906T140000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -3182,7 +3182,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H308008-20270907T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270907T120000Z
 DTEND:20270907T140000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -3200,7 +3200,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H308009-20270909T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270909T120000Z
 DTEND:20270909T140000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -3218,7 +3218,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H308009-20270910T120000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270910T120000Z
 DTEND:20270910T140000Z
 SUMMARY:KInderFerienBox Wie funktionieren Roboter und wie werden sie progra
@@ -3236,7 +3236,7 @@ URL:https://hdf-hn.de/kurs/kinderferienbox-wie-funktionieren-roboter-und-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:hdf-272H308010-20270910T090000Z@cosmos-entdecker
-DTSTAMP:20261225T095714Z
+DTSTAMP:20261226T092813Z
 DTSTART:20270910T090000Z
 DTEND:20270910T113000Z
 SUMMARY:KInderFerienBox Forscherwerkstatt Roboter - stecken\, entdecken\, v
