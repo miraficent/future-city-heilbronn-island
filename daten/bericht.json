@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-30T10:16:05.270Z",
+  "erstellt": "2026-12-31T10:08:50.575Z",
   "lesemodus": "live",
   "quellen": [
     {
@@ -18,20 +18,20 @@
         "aim:271994CMDB",
         "aim:271993AOER"
       ],
-      "dauerMs": 197310
+      "dauerMs": 205500
     },
     {
       "quelle": "experimenta",
       "name": "experimenta – Das Science Center",
       "ok": true,
-      "anzahlRoh": 39,
+      "anzahlRoh": 38,
       "anzahlAufgenommen": 3,
       "neu": [],
       "unsicher": [
         "experimenta:meine-freundin-roxy",
         "experimenta:kinderferienbetreuung"
       ],
-      "dauerMs": 1813
+      "dauerMs": 1232
     },
     {
       "quelle": "hdf",
@@ -60,7 +60,7 @@
         "hdf:271H507002",
         "hdf:271H116102"
       ],
-      "dauerMs": 20324
+      "dauerMs": 19334
     },
     {
       "quelle": "ipai",
@@ -70,7 +70,7 @@
       "anzahlAufgenommen": 11,
       "neu": [],
       "unsicher": [],
-      "dauerMs": 69251
+      "dauerMs": 60595
     }
   ],
   "gesamt": 106
